@@ -9,21 +9,21 @@
     "status": "active",
     "page": "https://dreamweave-mp.github.io/DreamWeave-Mod-Template/simplified/",
     "manifest": "https://dreamweave-mp.github.io/DreamWeave-Mod-Template/dreamweave/projects/9b7e3f21-6c4d-4a8b-b1e2-3f5a7c9d0e14.json",
-    "manifest_sha256": "f953852d54e5d603f882da88df5c714c422c92b8725bf47cf9bf436b60ebb19e",
-    "updated": "2026-11-27",
+    "manifest_sha256": "e480f5ab92fc3ff68c46d1ec1de07be81e5529b22234e9bb4b72b9bd1c6be58e",
+    "updated": "2026-11-28",
     "channels": {
-      "development": "1.0.1-dev.96",
+      "development": "1.0.1-dev.101",
       "stable": "1.0.0"
     }
   },
-  "advertised_sha256": "f953852d54e5d603f882da88df5c714c422c92b8725bf47cf9bf436b60ebb19e",
-  "ingested_sha256": "f953852d54e5d603f882da88df5c714c422c92b8725bf47cf9bf436b60ebb19e",
+  "advertised_sha256": "e480f5ab92fc3ff68c46d1ec1de07be81e5529b22234e9bb4b72b9bd1c6be58e",
+  "ingested_sha256": "e480f5ab92fc3ff68c46d1ec1de07be81e5529b22234e9bb4b72b9bd1c6be58e",
   "rejected": null,
   "health": "current",
   "problem": null,
   "media": null,
   "first_observed": "2026-09-28T23:19:01Z",
-  "last_changed": "2026-11-27T08:39:28Z",
-  "last_attempt": "2026-11-28T07:53:55Z",
-  "last_success": "2026-11-28T07:53:55Z"
+  "last_changed": "2026-11-28T20:09:00Z",
+  "last_attempt": "2026-11-28T20:09:00Z",
+  "last_success": "2026-11-28T20:09:00Z"
 }

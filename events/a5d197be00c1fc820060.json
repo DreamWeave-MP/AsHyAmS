@@ -1,0 +1,67 @@
+{
+  "id": "a5d197be00c1fc820060",
+  "kind": "changed",
+  "project": "74143198-50bf-434b-938e-816699a5d0a4",
+  "origin": "dreamweave-mp-github-io-dreamweave-mod-template-439f8bc8",
+  "name": "DreamWeave Mod Template",
+  "observed_at": "2026-11-28T20:09:00Z",
+  "before": "0c1de96aa0b5c1b0947bcf01ba1209643c2e528a56baccec05763c428b0e6570",
+  "after": "70011c0e4d59c2cc8779ee820034d732729a9f076341e5bed12a3c4fb958725e",
+  "changes": [
+    {
+      "change": "channel-head",
+      "channel": "development",
+      "before": "0.4.3-dev.96",
+      "after": "0.4.4-dev.101",
+      "changes": [
+        {
+          "change": "artifact-size",
+          "artifact": "jpk",
+          "before": 188388,
+          "after": 188386
+        }
+      ]
+    },
+    {
+      "change": "channel-head",
+      "channel": "stable",
+      "before": "0.4.2",
+      "after": "0.4.3",
+      "changes": [
+        {
+          "change": "artifact-size",
+          "artifact": "jpk",
+          "before": 188380,
+          "after": 188378
+        }
+      ]
+    },
+    {
+      "change": "release-added",
+      "version": "0.4.4-dev.101",
+      "channel": "development",
+      "date": "2026-11-28",
+      "status": "available",
+      "notes": null
+    },
+    {
+      "change": "release-added",
+      "version": "0.4.3",
+      "channel": "stable",
+      "date": "2026-11-28",
+      "status": "available",
+      "notes": {
+        "summary": "The template builds with magick 0.5, the vector and painting release, whose 0.1 API it uses unchanged and whose images it writes byte for byte as before.",
+        "changed": [
+          "Requires `org.dreamweave.magick` 0.5 instead of 0.1. The template's image pipeline reads, resizes and writes the same bytes under both.",
+          "Sites build with StroggForge v74 and jess 0.4.1."
+        ]
+      }
+    },
+    {
+      "change": "release-removed",
+      "version": "0.4.3-dev.96",
+      "channel": "development"
+    }
+  ]
+}

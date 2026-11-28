@@ -31,22 +31,22 @@
   },
   "channels": {
     "development": {
-      "version": "0.4.3-dev.96"
+      "version": "0.4.4-dev.101"
     },
     "stable": {
-      "version": "0.4.2"
+      "version": "0.4.3"
     }
   },
   "releases": [
     {
-      "version": "0.4.3-dev.96",
+      "version": "0.4.4-dev.101",
       "channel": "development",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "status": "available",
       "source": {
         "repository": "https://github.com/DreamWeave-MP/DreamWeave-Mod-Template",
         "release": "dev-build",
-        "revision": "bb16e72f5db676c251aa25c2993fe866a62aeca1"
+        "revision": "1c1e5e513fe8a3e4ed7d576431fcf7174306e85a"
       },
       "runtimes": {},
       "platforms": [],
@@ -71,18 +71,18 @@
         {
           "id": "jpk",
           "format": "jpk",
-          "filename": "org.dreamweave.mod-template-0.4.3-dev.96.jpk",
+          "filename": "org.dreamweave.mod-template-0.4.4-dev.101.jpk",
           "media_type": "application/vnd.jess.jpk",
-          "size": 188388,
+          "size": 188386,
           "digests": {
-            "sha256": "ca21ef4258a1005c040ff36f466ed270ec062fa52e111420f4ee50c9fbdce4bc"
+            "sha256": "02206f2c580c0a3a91393b4340e374db843e9ae65fd9e278e940224c90e19ab6"
           },
           "jess": {
             "package": "org.dreamweave.mod-template",
             "jess_api": "1",
-            "content_digest": "c8ab56b4900bdd12257b02446f908508b6e8176d1483ea72184daa916c447906",
+            "content_digest": "ab83f441b060e57650f9027f17c36d214fdf2a31866d2b94d0c0698cad48bb23",
             "dependencies": {
-              "org.dreamweave.magick": "0.1.2",
+              "org.dreamweave.magick": "0.5",
               "org.dreamweave.site": "=0.1.1",
               "org.dreamweave.theme": "=0.2.1",
               "org.dreamweave.vfs": "2"
@@ -90,7 +90,74 @@
           },
           "sources": [
             {
-              "url": "https://github.com/DreamWeave-MP/DreamWeave-Mod-Template/releases/download/dev-build/org.dreamweave.mod-template-0.4.3-dev.96.jpk",
+              "url": "https://github.com/DreamWeave-MP/DreamWeave-Mod-Template/releases/download/dev-build/org.dreamweave.mod-template-0.4.4-dev.101.jpk",
+              "kind": "publisher"
+            }
+          ],
+          "signatures": []
+        }
+      ]
+    },
+    {
+      "version": "0.4.3",
+      "channel": "stable",
+      "date": "2026-11-28",
+      "status": "available",
+      "source": {
+        "repository": "https://github.com/DreamWeave-MP/DreamWeave-Mod-Template",
+        "tag": "template-0.4.3",
+        "revision": "149dd95ded80cbb9edfb202b9f01a8884c4e2436"
+      },
+      "notes": {
+        "summary": "The template builds with magick 0.5, the vector and painting release, whose 0.1 API it uses unchanged and whose images it writes byte for byte as before.",
+        "changed": [
+          "Requires `org.dreamweave.magick` 0.5 instead of 0.1. The template's image pipeline reads, resizes and writes the same bytes under both.",
+          "Sites build with StroggForge v74 and jess 0.4.1."
+        ]
+      },
+      "runtimes": {},
+      "platforms": [],
+      "provides": [],
+      "relationships": [],
+      "components": [
+        {
+          "id": "main",
+          "name": "DreamWeave Mod Template",
+          "path": ".",
+          "required": true,
+          "default": true,
+          "requires": [],
+          "conflicts": [],
+          "suggested_with": []
+        }
+      ],
+      "groups": [],
+      "extensions": {},
+      "critical_extensions": [],
+      "artifacts": [
+        {
+          "id": "jpk",
+          "format": "jpk",
+          "filename": "org.dreamweave.mod-template-0.4.3.jpk",
+          "media_type": "application/vnd.jess.jpk",
+          "size": 188378,
+          "digests": {
+            "sha256": "bbab6cae0546b983f820f861bec71e9749003c7ddb5fb482d311387d5821db6f"
+          },
+          "jess": {
+            "package": "org.dreamweave.mod-template",
+            "jess_api": "1",
+            "content_digest": "ceb0ea3840b8f575d738efb6481b18911ff9f982ce65ce4968d4068b7cbc5e4e",
+            "dependencies": {
+              "org.dreamweave.magick": "0.5",
+              "org.dreamweave.site": "=0.1.1",
+              "org.dreamweave.theme": "=0.2.1",
+              "org.dreamweave.vfs": "2"
+            }
+          },
+          "sources": [
+            {
+              "url": "https://github.com/DreamWeave-MP/DreamWeave-Mod-Template/releases/download/template-0.4.3/org.dreamweave.mod-template-0.4.3.jpk",
               "kind": "publisher"
             }
           ],

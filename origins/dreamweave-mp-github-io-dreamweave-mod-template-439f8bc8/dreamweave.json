@@ -15,10 +15,10 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/DreamWeave-Mod-Template/home/",
       "manifest": "https://dreamweave-mp.github.io/DreamWeave-Mod-Template/dreamweave/projects/4d0c9f6e-2b1a-4c8e-9f3a-7e5d1b2c6a90.json",
-      "manifest_sha256": "792309494ef8ee74980bc6a464c1cd60d56142d26fec7fd447a81f275130bff6",
-      "updated": "2026-11-27",
+      "manifest_sha256": "6f4c1d7bd2fb130319cc63f0f58e851ed256a04425c6d6fc197dadc0bb848fa4",
+      "updated": "2026-11-28",
       "channels": {
-        "development": "1.1.1-dev.96",
+        "development": "1.1.1-dev.101",
         "stable": "1.1.0"
       }
     },
@@ -31,11 +31,11 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/DreamWeave-Mod-Template/template/",
       "manifest": "https://dreamweave-mp.github.io/DreamWeave-Mod-Template/dreamweave/projects/74143198-50bf-434b-938e-816699a5d0a4.json",
-      "manifest_sha256": "0c1de96aa0b5c1b0947bcf01ba1209643c2e528a56baccec05763c428b0e6570",
-      "updated": "2026-11-27",
+      "manifest_sha256": "70011c0e4d59c2cc8779ee820034d732729a9f076341e5bed12a3c4fb958725e",
+      "updated": "2026-11-28",
       "channels": {
-        "development": "0.4.3-dev.96",
-        "stable": "0.4.2"
+        "development": "0.4.4-dev.101",
+        "stable": "0.4.3"
       }
     },
     {
@@ -46,10 +46,10 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/DreamWeave-Mod-Template/simplified/",
       "manifest": "https://dreamweave-mp.github.io/DreamWeave-Mod-Template/dreamweave/projects/9b7e3f21-6c4d-4a8b-b1e2-3f5a7c9d0e14.json",
-      "manifest_sha256": "f953852d54e5d603f882da88df5c714c422c92b8725bf47cf9bf436b60ebb19e",
-      "updated": "2026-11-27",
+      "manifest_sha256": "e480f5ab92fc3ff68c46d1ec1de07be81e5529b22234e9bb4b72b9bd1c6be58e",
+      "updated": "2026-11-28",
       "channels": {
-        "development": "1.0.1-dev.96",
+        "development": "1.0.1-dev.101",
         "stable": "1.0.0"
       }
     }

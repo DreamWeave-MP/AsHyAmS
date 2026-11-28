@@ -9,15 +9,15 @@
   ],
   "redirects": [],
   "validators": {
-    "etag": "\"6b08ea43-988\"",
-    "last_modified": "Fri, 27 Nov 2026 02:26:11 GMT"
+    "etag": "\"6b0ac740-98b\"",
+    "last_modified": "Sat, 28 Nov 2026 12:21:20 GMT"
   },
-  "index_sha256": "6732841b53bdb948209af0a3234eab4d1242dcfffc03036fa5fc699026d59019",
+  "index_sha256": "a34be23d25d63bf7443b2bf51026d6490c6d6674b4912b51f01da1bf0c52168e",
   "health": "healthy",
   "problem": null,
   "issues": [],
   "previous": [],
   "first_observed": "2026-09-28T23:19:01Z",
-  "last_attempt": "2026-11-28T07:53:55Z",
-  "last_success": "2026-11-28T07:53:55Z"
+  "last_attempt": "2026-11-28T20:09:00Z",
+  "last_success": "2026-11-28T20:09:00Z"
 }

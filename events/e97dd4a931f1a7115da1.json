@@ -1,0 +1,39 @@
+{
+  "id": "e97dd4a931f1a7115da1",
+  "kind": "changed",
+  "project": "4d0c9f6e-2b1a-4c8e-9f3a-7e5d1b2c6a90",
+  "origin": "dreamweave-mp-github-io-dreamweave-mod-template-439f8bc8",
+  "name": "Candlelight",
+  "observed_at": "2026-11-28T20:09:00Z",
+  "before": "792309494ef8ee74980bc6a464c1cd60d56142d26fec7fd447a81f275130bff6",
+  "after": "6f4c1d7bd2fb130319cc63f0f58e851ed256a04425c6d6fc197dadc0bb848fa4",
+  "changes": [
+    {
+      "change": "channel-head",
+      "channel": "development",
+      "before": "1.1.1-dev.96",
+      "after": "1.1.1-dev.101",
+      "changes": [
+        {
+          "change": "artifact-size",
+          "artifact": "fomod",
+          "before": 284067,
+          "after": 284070
+        }
+      ]
+    },
+    {
+      "change": "release-added",
+      "version": "1.1.1-dev.101",
+      "channel": "development",
+      "date": "2026-11-28",
+      "status": "available",
+      "notes": null
+    },
+    {
+      "change": "release-removed",
+      "version": "1.1.1-dev.96",
+      "channel": "development"
+    }
+  ]
+}

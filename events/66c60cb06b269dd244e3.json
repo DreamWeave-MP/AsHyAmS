@@ -1,0 +1,39 @@
+{
+  "id": "66c60cb06b269dd244e3",
+  "kind": "changed",
+  "project": "9b7e3f21-6c4d-4a8b-b1e2-3f5a7c9d0e14",
+  "origin": "dreamweave-mp-github-io-dreamweave-mod-template-439f8bc8",
+  "name": "Tallow",
+  "observed_at": "2026-11-28T20:09:00Z",
+  "before": "f953852d54e5d603f882da88df5c714c422c92b8725bf47cf9bf436b60ebb19e",
+  "after": "e480f5ab92fc3ff68c46d1ec1de07be81e5529b22234e9bb4b72b9bd1c6be58e",
+  "changes": [
+    {
+      "change": "channel-head",
+      "channel": "development",
+      "before": "1.0.1-dev.96",
+      "after": "1.0.1-dev.101",
+      "changes": [
+        {
+          "change": "artifact-size",
+          "artifact": "flat",
+          "before": 119305,
+          "after": 119308
+        }
+      ]
+    },
+    {
+      "change": "release-added",
+      "version": "1.0.1-dev.101",
+      "channel": "development",
+      "date": "2026-11-28",
+      "status": "available",
+      "notes": null
+    },
+    {
+      "change": "release-removed",
+      "version": "1.0.1-dev.96",
+      "channel": "development"
+    }
+  ]
+}
