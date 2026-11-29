@@ -11,9 +11,9 @@
     },
     {
       "url": "https://dreamweave-mp.github.io/DreamWeave-Mod-Template/dreamweave.json",
-      "outcome": "a DreamWeave site index"
+      "outcome": "site index unchanged (HTTP 304)"
     }
   ],
-  "last_attempt": "2026-11-28T20:09:00Z",
-  "last_success": "2026-11-28T20:09:00Z"
+  "last_attempt": "2026-11-29T07:31:53Z",
+  "last_success": "2026-11-29T07:31:53Z"
 }
