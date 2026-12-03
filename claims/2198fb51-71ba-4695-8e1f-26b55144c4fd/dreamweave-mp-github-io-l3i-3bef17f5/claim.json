@@ -4,25 +4,25 @@
   "entry": {
     "id": "2198fb51-71ba-4695-8e1f-26b55144c4fd",
     "name": "l3i",
-    "summary": "The Luau runtime for DreamWeave: a Rust binder that owns its Luau 0.747 build, plans every VM before it exists, and lowers hot script calls to native code.",
+    "summary": "The Luau runtime for DreamWeave: a Rust binder that owns its Luau 0.748 build, plans every VM before it exists, and lowers hot script calls to native code.",
     "type": "library",
     "status": "active",
     "page": "https://dreamweave-mp.github.io/l3i/home/",
     "manifest": "https://dreamweave-mp.github.io/l3i/dreamweave/projects/2198fb51-71ba-4695-8e1f-26b55144c4fd.json",
-    "manifest_sha256": "e512448b754bc2c56d522710efbf55a1b671c9f1bf7af7aae18476dbd4e395cf",
+    "manifest_sha256": "75661830ab381e74486d225c821b192951c4e9e9e64968e9847830995a345a0c",
     "updated": "2026-11-26",
     "channels": {
       "stable": "1.0.0"
     }
   },
-  "advertised_sha256": "e512448b754bc2c56d522710efbf55a1b671c9f1bf7af7aae18476dbd4e395cf",
-  "ingested_sha256": "e512448b754bc2c56d522710efbf55a1b671c9f1bf7af7aae18476dbd4e395cf",
+  "advertised_sha256": "75661830ab381e74486d225c821b192951c4e9e9e64968e9847830995a345a0c",
+  "ingested_sha256": "75661830ab381e74486d225c821b192951c4e9e9e64968e9847830995a345a0c",
   "rejected": null,
   "health": "current",
   "problem": null,
   "media": null,
   "first_observed": "2026-09-30T01:45:06Z",
-  "last_changed": "2026-11-26T21:37:00Z",
-  "last_attempt": "2026-12-02T02:39:18Z",
-  "last_success": "2026-12-02T02:39:18Z"
+  "last_changed": "2026-12-03T07:29:02Z",
+  "last_attempt": "2026-12-03T07:29:02Z",
+  "last_success": "2026-12-03T07:29:02Z"
 }

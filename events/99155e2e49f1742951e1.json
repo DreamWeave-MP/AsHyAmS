@@ -1,0 +1,18 @@
+{
+  "id": "99155e2e49f1742951e1",
+  "kind": "changed",
+  "project": "2198fb51-71ba-4695-8e1f-26b55144c4fd",
+  "origin": "dreamweave-mp-github-io-l3i-3bef17f5",
+  "name": "l3i",
+  "observed_at": "2026-12-03T07:29:02Z",
+  "before": "e512448b754bc2c56d522710efbf55a1b671c9f1bf7af7aae18476dbd4e395cf",
+  "after": "75661830ab381e74486d225c821b192951c4e9e9e64968e9847830995a345a0c",
+  "changes": [
+    {
+      "change": "project-field",
+      "field": "summary",
+      "before": "The Luau runtime for DreamWeave: a Rust binder that owns its Luau 0.747 build, plans every VM before it exists, and lowers hot script calls to native code.",
+      "after": "The Luau runtime for DreamWeave: a Rust binder that owns its Luau 0.748 build, plans every VM before it exists, and lowers hot script calls to native code."
+    }
+  ]
+}
