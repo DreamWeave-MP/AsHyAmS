@@ -1,0 +1,48 @@
+{
+  "id": "afa7d9ce6074727297e4",
+  "kind": "changed",
+  "project": "f82752ac-e7f6-43c0-8c2f-d91b7f6b3dda",
+  "origin": "dreamweave-mp-github-io-dream-net-f21eb97b",
+  "name": "dream-net",
+  "observed_at": "2026-12-14T14:13:04Z",
+  "before": "9c649391038b68aa99cddedbc66575971120ef5408c4196a1db85208a0fee1ab",
+  "after": "a4f49a5ed4efb4792fb0df3512499061ca93451e50066e978fc96a3eb4a2fa3e",
+  "changes": [
+    {
+      "change": "channel-head",
+      "channel": "stable",
+      "before": "2.1.0",
+      "after": "3.0.0",
+      "changes": [
+        {
+          "change": "artifact-size",
+          "artifact": "crate",
+          "before": 503602,
+          "after": 511995
+        }
+      ]
+    },
+    {
+      "change": "release-added",
+      "version": "3.0.0",
+      "channel": "stable",
+      "date": "2026-12-14",
+      "status": "available",
+      "notes": {
+        "summary": "A server listens only on the address it is given, and the handshake is stricter about which challenge answers which connect token. 3.0.0 and 2.1.0 peers connect to each other.",
+        "fixed": [
+          "The server took a connecting client's id and user data from its challenge without checking that the challenge was issued for the connect token that opened the attempt. Each challenge is now sealed for one token and one attempt.",
+          "Abandoned handshakes could fill the server's history of 2048 connect tokens and keep new clients out until those tokens expired. When the history is full, an attempt that can no longer complete gives up its place. A token that connected never does before it expires.",
+          "A build for Xbox would have had no random source and said nothing. It now fails to compile. dream-net doesn't support Xbox.",
+          "Three comments said a client refuses a token it already used. Since 2.1.0 only the server does.",
+          "The documentation's first program, and its example of a schema mismatch, never connected: since 2.0.0 a server refuses a 30-second token minted in the second it starts. Both now ask for 60 seconds.",
+          "The documentation called l3i's module `@dream/net`. It is `@dream/udp`."
+        ],
+        "breaking": [
+          "A server binds `public_address` and nothing else. Until now it bound every interface on that port, so a server created for `127.0.0.1` was open to the network. If clients reach yours through an address the machine doesn't have (NAT, a cloud provider's public IP), set `bind_address`, or `Server::new` fails with `AddrNotAvailable`.",
+          "`ServerConfig` has a new field, `bind_address: Option<SocketAddr>`. `None` binds the public address. `0.0.0.0` or `[::]` with the port listens on every interface, as before."
+        ]
+      }
+    }
+  ]
+}
