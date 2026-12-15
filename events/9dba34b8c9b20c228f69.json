@@ -1,0 +1,66 @@
+{
+  "id": "9dba34b8c9b20c228f69",
+  "kind": "changed",
+  "project": "74143198-50bf-434b-938e-816699a5d0a4",
+  "origin": "dreamweave-mp-github-io-dreamweave-mod-template-439f8bc8",
+  "name": "DreamWeave Mod Template",
+  "observed_at": "2026-12-15T13:59:40Z",
+  "before": "70011c0e4d59c2cc8779ee820034d732729a9f076341e5bed12a3c4fb958725e",
+  "after": "acc171f8c6d0e398f89c11bd2b0eb1a510b017ef4b55654a242e3c0f3159e8a5",
+  "changes": [
+    {
+      "change": "channel-head",
+      "channel": "development",
+      "before": "0.4.4-dev.101",
+      "after": "0.4.5-dev.109",
+      "changes": [
+        {
+          "change": "artifact-size",
+          "artifact": "jpk",
+          "before": 188386,
+          "after": 188392
+        }
+      ]
+    },
+    {
+      "change": "channel-head",
+      "channel": "stable",
+      "before": "0.4.3",
+      "after": "0.4.4",
+      "changes": [
+        {
+          "change": "artifact-size",
+          "artifact": "jpk",
+          "before": 188378,
+          "after": 188384
+        }
+      ]
+    },
+    {
+      "change": "release-added",
+      "version": "0.4.5-dev.109",
+      "channel": "development",
+      "date": "2026-12-14",
+      "status": "available",
+      "notes": null
+    },
+    {
+      "change": "release-added",
+      "version": "0.4.4",
+      "channel": "stable",
+      "date": "2026-12-14",
+      "status": "available",
+      "notes": {
+        "summary": "A list item written over several lines shows up whole on the page.",
+        "fixed": [
+          "A wrapped list item was cut at its first line break and the rest of it became a paragraph after the list, which also broke the cards of `features()`. The DreamWeave Site 0.1.2 keeps the lines together."
+        ]
+      }
+    },
+    {
+      "change": "release-removed",
+      "version": "0.4.4-dev.101",
+      "channel": "development"
+    }
+  ]
+}

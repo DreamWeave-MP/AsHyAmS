@@ -31,22 +31,22 @@
   },
   "channels": {
     "development": {
-      "version": "0.4.4-dev.101"
+      "version": "0.4.5-dev.109"
     },
     "stable": {
-      "version": "0.4.3"
+      "version": "0.4.4"
     }
   },
   "releases": [
     {
-      "version": "0.4.4-dev.101",
+      "version": "0.4.5-dev.109",
       "channel": "development",
-      "date": "2026-11-28",
+      "date": "2026-12-14",
       "status": "available",
       "source": {
         "repository": "https://github.com/DreamWeave-MP/DreamWeave-Mod-Template",
         "release": "dev-build",
-        "revision": "1c1e5e513fe8a3e4ed7d576431fcf7174306e85a"
+        "revision": "66d1e542bf2074f82cb0516b82e8ced6e427dd19"
       },
       "runtimes": {},
       "platforms": [],
@@ -71,26 +71,92 @@
         {
           "id": "jpk",
           "format": "jpk",
-          "filename": "org.dreamweave.mod-template-0.4.4-dev.101.jpk",
+          "filename": "org.dreamweave.mod-template-0.4.5-dev.109.jpk",
           "media_type": "application/vnd.jess.jpk",
-          "size": 188386,
+          "size": 188392,
           "digests": {
-            "sha256": "02206f2c580c0a3a91393b4340e374db843e9ae65fd9e278e940224c90e19ab6"
+            "sha256": "ceadcc779a767556a988fe963c519c2aeae416d096b66bff232b9cf9e83d00a3"
           },
           "jess": {
             "package": "org.dreamweave.mod-template",
             "jess_api": "1",
-            "content_digest": "ab83f441b060e57650f9027f17c36d214fdf2a31866d2b94d0c0698cad48bb23",
+            "content_digest": "624b1bf89fae7826ce60191320c9dda3e1c16c059ad9bb6d6cd1efd9fb65fc77",
             "dependencies": {
               "org.dreamweave.magick": "0.5",
-              "org.dreamweave.site": "=0.1.1",
+              "org.dreamweave.site": "=0.1.2",
               "org.dreamweave.theme": "=0.2.1",
               "org.dreamweave.vfs": "2"
             }
           },
           "sources": [
             {
-              "url": "https://github.com/DreamWeave-MP/DreamWeave-Mod-Template/releases/download/dev-build/org.dreamweave.mod-template-0.4.4-dev.101.jpk",
+              "url": "https://github.com/DreamWeave-MP/DreamWeave-Mod-Template/releases/download/dev-build/org.dreamweave.mod-template-0.4.5-dev.109.jpk",
+              "kind": "publisher"
+            }
+          ],
+          "signatures": []
+        }
+      ]
+    },
+    {
+      "version": "0.4.4",
+      "channel": "stable",
+      "date": "2026-12-14",
+      "status": "available",
+      "source": {
+        "repository": "https://github.com/DreamWeave-MP/DreamWeave-Mod-Template",
+        "tag": "template-0.4.4",
+        "revision": "f721a3f460645df2089a321871b931744c321a05"
+      },
+      "notes": {
+        "summary": "A list item written over several lines shows up whole on the page.",
+        "fixed": [
+          "A wrapped list item was cut at its first line break and the rest of it became a paragraph after the list, which also broke the cards of `features()`. The DreamWeave Site 0.1.2 keeps the lines together."
+        ]
+      },
+      "runtimes": {},
+      "platforms": [],
+      "provides": [],
+      "relationships": [],
+      "components": [
+        {
+          "id": "main",
+          "name": "DreamWeave Mod Template",
+          "path": ".",
+          "required": true,
+          "default": true,
+          "requires": [],
+          "conflicts": [],
+          "suggested_with": []
+        }
+      ],
+      "groups": [],
+      "extensions": {},
+      "critical_extensions": [],
+      "artifacts": [
+        {
+          "id": "jpk",
+          "format": "jpk",
+          "filename": "org.dreamweave.mod-template-0.4.4.jpk",
+          "media_type": "application/vnd.jess.jpk",
+          "size": 188384,
+          "digests": {
+            "sha256": "09ceb8ba18c8d06a612b58c716f467a3dd8812777f1c4d65f24efae5fff7bf47"
+          },
+          "jess": {
+            "package": "org.dreamweave.mod-template",
+            "jess_api": "1",
+            "content_digest": "bc273ac853ed007e054c04c226ba9127231421cdf194f956fb1d0b13ced239a3",
+            "dependencies": {
+              "org.dreamweave.magick": "0.5",
+              "org.dreamweave.site": "=0.1.2",
+              "org.dreamweave.theme": "=0.2.1",
+              "org.dreamweave.vfs": "2"
+            }
+          },
+          "sources": [
+            {
+              "url": "https://github.com/DreamWeave-MP/DreamWeave-Mod-Template/releases/download/template-0.4.4/org.dreamweave.mod-template-0.4.4.jpk",
               "kind": "publisher"
             }
           ],

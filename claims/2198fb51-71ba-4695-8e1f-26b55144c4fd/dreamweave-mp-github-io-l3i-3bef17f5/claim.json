@@ -9,20 +9,20 @@
     "status": "active",
     "page": "https://dreamweave-mp.github.io/l3i/home/",
     "manifest": "https://dreamweave-mp.github.io/l3i/dreamweave/projects/2198fb51-71ba-4695-8e1f-26b55144c4fd.json",
-    "manifest_sha256": "af78663ba555a6f37b6b2f028e20703b64381191aadd5a2b462b2a85323491fa",
-    "updated": "2026-11-26",
+    "manifest_sha256": "8512611cb5f6b67514b311a4ffd507d7e131417b18a1428e9ebca6e3f299ad65",
+    "updated": "2026-12-15",
     "channels": {
-      "stable": "1.0.0"
+      "stable": "4.0.2"
     }
   },
-  "advertised_sha256": "af78663ba555a6f37b6b2f028e20703b64381191aadd5a2b462b2a85323491fa",
-  "ingested_sha256": "af78663ba555a6f37b6b2f028e20703b64381191aadd5a2b462b2a85323491fa",
+  "advertised_sha256": "8512611cb5f6b67514b311a4ffd507d7e131417b18a1428e9ebca6e3f299ad65",
+  "ingested_sha256": "8512611cb5f6b67514b311a4ffd507d7e131417b18a1428e9ebca6e3f299ad65",
   "rejected": null,
   "health": "current",
   "problem": null,
   "media": null,
   "first_observed": "2026-09-30T01:45:06Z",
-  "last_changed": "2026-12-14T14:13:04Z",
-  "last_attempt": "2026-12-14T14:13:04Z",
-  "last_success": "2026-12-14T14:13:04Z"
+  "last_changed": "2026-12-15T13:59:40Z",
+  "last_attempt": "2026-12-15T13:59:40Z",
+  "last_success": "2026-12-15T13:59:40Z"
 }

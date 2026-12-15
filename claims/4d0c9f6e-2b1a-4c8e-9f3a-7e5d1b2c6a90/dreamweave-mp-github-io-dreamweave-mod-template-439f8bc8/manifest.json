@@ -80,7 +80,7 @@
   },
   "channels": {
     "development": {
-      "version": "1.1.1-dev.101"
+      "version": "1.1.1-dev.109"
     },
     "stable": {
       "version": "1.1.0"
@@ -88,14 +88,14 @@
   },
   "releases": [
     {
-      "version": "1.1.1-dev.101",
+      "version": "1.1.1-dev.109",
       "channel": "development",
-      "date": "2026-11-28",
+      "date": "2026-12-14",
       "status": "available",
       "source": {
         "repository": "https://github.com/DreamWeave-MP/DreamWeave-Mod-Template",
         "release": "dev-build",
-        "revision": "1c1e5e513fe8a3e4ed7d576431fcf7174306e85a"
+        "revision": "66d1e542bf2074f82cb0516b82e8ced6e427dd19"
       },
       "runtimes": {
         "openmw": ">=0.49"
@@ -262,7 +262,7 @@
           "media_type": "application/zip",
           "size": 284070,
           "digests": {
-            "sha256": "89e7031de78a73a9215d15f41ce8986aec770f86e66523080a2432c1548153ae"
+            "sha256": "497d96b970b03b5d9ea00901f931f5be3bb1aff62ece2790ff3f1e69cc885a96"
           },
           "layout": {
             "release_document": "dreamweave.release.json",

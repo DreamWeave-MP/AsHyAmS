@@ -1,0 +1,66 @@
+{
+  "id": "72386f9d4de92dad77af",
+  "kind": "changed",
+  "project": "0d00eb81-e2ac-4e51-a4ae-718241adc828",
+  "origin": "dreamweave-mp-github-io-dreamweave-site-6160cc76",
+  "name": "DreamWeave Site",
+  "observed_at": "2026-12-15T13:59:40Z",
+  "before": "406eb43394721f9fd530752357097cc2d0c6f05d08226e0311a8cea396ce3554",
+  "after": "155f3818fa9d0f3ff8d512ff10434cb0b282289d6229c3746f26876260ed9ee3",
+  "changes": [
+    {
+      "change": "channel-head",
+      "channel": "development",
+      "before": "0.1.2-dev.11",
+      "after": "0.1.3-dev.20",
+      "changes": [
+        {
+          "change": "artifact-size",
+          "artifact": "jpk",
+          "before": 115305,
+          "after": 115902
+        }
+      ]
+    },
+    {
+      "change": "channel-head",
+      "channel": "stable",
+      "before": "0.1.1",
+      "after": "0.1.2",
+      "changes": [
+        {
+          "change": "artifact-size",
+          "artifact": "jpk",
+          "before": 115294,
+          "after": 115895
+        }
+      ]
+    },
+    {
+      "change": "release-added",
+      "version": "0.1.3-dev.20",
+      "channel": "development",
+      "date": "2026-12-14",
+      "status": "available",
+      "notes": null
+    },
+    {
+      "change": "release-added",
+      "version": "0.1.2",
+      "channel": "stable",
+      "date": "2026-12-14",
+      "status": "available",
+      "notes": {
+        "summary": "A wrapped list item stays one item.",
+        "fixed": [
+          "A list item written over several lines was cut at the first line break, and the rest of it became a paragraph after the list. The lines that follow now belong to the item, up to a blank line or a block of another kind."
+        ]
+      }
+    },
+    {
+      "change": "release-removed",
+      "version": "0.1.2-dev.11",
+      "channel": "development"
+    }
+  ]
+}

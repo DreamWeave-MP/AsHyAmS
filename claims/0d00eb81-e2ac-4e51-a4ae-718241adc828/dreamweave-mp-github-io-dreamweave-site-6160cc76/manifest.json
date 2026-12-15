@@ -31,22 +31,22 @@
   },
   "channels": {
     "development": {
-      "version": "0.1.2-dev.11"
+      "version": "0.1.3-dev.20"
     },
     "stable": {
-      "version": "0.1.1"
+      "version": "0.1.2"
     }
   },
   "releases": [
     {
-      "version": "0.1.2-dev.11",
+      "version": "0.1.3-dev.20",
       "channel": "development",
-      "date": "2026-10-24",
+      "date": "2026-12-14",
       "status": "available",
       "source": {
         "repository": "https://github.com/DreamWeave-MP/dreamweave-site",
         "release": "development",
-        "revision": "d706e6ebc8a462db5135338bdf76cb37257a985a"
+        "revision": "5eef8c701c307af7e4f3dbd562c1d47fb1d06cb2"
       },
       "runtimes": {},
       "platforms": [],
@@ -71,21 +71,82 @@
         {
           "id": "jpk",
           "format": "jpk",
-          "filename": "org.dreamweave.site-0.1.2-dev.11.jpk",
+          "filename": "org.dreamweave.site-0.1.3-dev.20.jpk",
           "media_type": "application/vnd.jess.jpk",
-          "size": 115305,
+          "size": 115902,
           "digests": {
-            "sha256": "fa77c2a794863d2850c1ba7d34138d38b3e74daf23a2e8fbb1734b2afff241dc"
+            "sha256": "e805a643174b4b6769aee0970fdf49af433aed9aa0fb49211c8540237d162cc2"
           },
           "jess": {
             "package": "org.dreamweave.site",
             "jess_api": "1",
-            "content_digest": "72d3c9e6b08034a3c4252c68e5f6fbc384bbd4271d3b7c6fe03dd8ad28947439",
+            "content_digest": "41980e0b5b9b4b345a47c6098eca99ebd16fa81a2d011cec2e4713a87d475ec6",
             "dependencies": {}
           },
           "sources": [
             {
-              "url": "https://github.com/DreamWeave-MP/dreamweave-site/releases/download/development/org.dreamweave.site-0.1.2-dev.11.jpk",
+              "url": "https://github.com/DreamWeave-MP/dreamweave-site/releases/download/development/org.dreamweave.site-0.1.3-dev.20.jpk",
+              "kind": "publisher"
+            }
+          ],
+          "signatures": []
+        }
+      ]
+    },
+    {
+      "version": "0.1.2",
+      "channel": "stable",
+      "date": "2026-12-14",
+      "status": "available",
+      "source": {
+        "repository": "https://github.com/DreamWeave-MP/dreamweave-site",
+        "tag": "site-0.1.2",
+        "revision": "c0b0c7e77ada67f01e2e0b48282ccaeac9778ea8"
+      },
+      "notes": {
+        "summary": "A wrapped list item stays one item.",
+        "fixed": [
+          "A list item written over several lines was cut at the first line break, and the rest of it became a paragraph after the list. The lines that follow now belong to the item, up to a blank line or a block of another kind."
+        ]
+      },
+      "runtimes": {},
+      "platforms": [],
+      "provides": [],
+      "relationships": [],
+      "components": [
+        {
+          "id": "main",
+          "name": "DreamWeave Site",
+          "path": ".",
+          "required": true,
+          "default": true,
+          "requires": [],
+          "conflicts": [],
+          "suggested_with": []
+        }
+      ],
+      "groups": [],
+      "extensions": {},
+      "critical_extensions": [],
+      "artifacts": [
+        {
+          "id": "jpk",
+          "format": "jpk",
+          "filename": "org.dreamweave.site-0.1.2.jpk",
+          "media_type": "application/vnd.jess.jpk",
+          "size": 115895,
+          "digests": {
+            "sha256": "3f9903c5336266e8ab578487c62af3f88ac93261c50ffe063eee85fcfbcddea9"
+          },
+          "jess": {
+            "package": "org.dreamweave.site",
+            "jess_api": "1",
+            "content_digest": "b1fe01983c91e9e160c307f55daa138bf103f1e639184ec615b6c1d2a39b7ab6",
+            "dependencies": {}
+          },
+          "sources": [
+            {
+              "url": "https://github.com/DreamWeave-MP/dreamweave-site/releases/download/site-0.1.2/org.dreamweave.site-0.1.2.jpk",
               "kind": "publisher"
             }
           ],
