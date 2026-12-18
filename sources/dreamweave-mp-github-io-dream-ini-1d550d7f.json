@@ -1,9 +1,9 @@
 {
   "url": "https://dreamweave-mp.github.io/dream-ini/",
   "origin": "dreamweave-mp-github-io-dream-ini-11f42276",
-  "health": "resolved",
-  "problem": null,
-  "method": "found by walking up the path",
+  "health": "no-index",
+  "problem": "no dreamweave.json between https://dreamweave-mp.github.io/dream-ini/ and the root of https://dreamweave-mp.github.io/, and no page advertised one",
+  "method": null,
   "trail": [
     {
       "url": "https://dreamweave-mp.github.io/dream-ini/",
@@ -11,9 +11,13 @@
     },
     {
       "url": "https://dreamweave-mp.github.io/dream-ini/dreamweave.json",
-      "outcome": "site index unchanged (HTTP 304)"
+      "outcome": "HTTP 503"
+    },
+    {
+      "url": "https://dreamweave-mp.github.io/dreamweave.json",
+      "outcome": "HTTP 404"
     }
   ],
-  "last_attempt": "2026-12-18T12:51:07Z",
+  "last_attempt": "2026-12-18T22:02:17Z",
   "last_success": "2026-12-18T12:51:07Z"
 }
