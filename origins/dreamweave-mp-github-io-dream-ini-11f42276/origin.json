@@ -13,11 +13,11 @@
     "last_modified": "Sat, 24 Oct 2026 21:22:34 GMT"
   },
   "index_sha256": "7cc6c165c294284a8dc4a055b65c269326feb7754f21705d6462238af3af71ff",
-  "health": "no-index",
-  "problem": "no dreamweave.json between https://dreamweave-mp.github.io/dream-ini/ and the root of https://dreamweave-mp.github.io/, and no page advertised one",
+  "health": "healthy",
+  "problem": null,
   "issues": [],
   "previous": [],
   "first_observed": "2026-09-30T01:45:06Z",
-  "last_attempt": "2026-12-18T22:02:17Z",
-  "last_success": "2026-12-18T12:51:07Z"
+  "last_attempt": "2026-12-19T05:17:22Z",
+  "last_success": "2026-12-19T05:17:22Z"
 }
