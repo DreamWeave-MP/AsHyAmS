@@ -1,0 +1,31 @@
+{
+  "id": "5d7776ee90439e0ab4d0",
+  "kind": "changed",
+  "project": "d870dfb4-f434-4dd9-91e8-1a71c0e541bb",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Visual Soul Gems",
+  "observed_at": "2026-12-20T12:23:26Z",
+  "before": "b4593cca407e44eb2906378fe862bba1f4080161cf724171696bcbd3e9565e80",
+  "after": "58d87b0ac1eeb56d575d6bc65317645a74764726242b97325340e4851206e604",
+  "changes": [
+    {
+      "change": "release-date",
+      "version": "1.2-dev.5",
+      "before": "2026-11-15",
+      "after": "2026-12-20"
+    },
+    {
+      "change": "release-amended",
+      "version": "1.2-dev.5",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "187b62ed28f38e00748145e98973ed4fc499a626",
+          "after": "42d96fd44f0650ec67ecaa20ad080f5d3e3f2e15"
+        }
+      ]
+    }
+  ]
+}

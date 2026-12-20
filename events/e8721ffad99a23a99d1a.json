@@ -1,0 +1,31 @@
+{
+  "id": "e8721ffad99a23a99d1a",
+  "kind": "changed",
+  "project": "a9796e0f-2e06-402b-b1c5-c80a8bda1096",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Sh4des",
+  "observed_at": "2026-12-20T12:23:26Z",
+  "before": "dd64ab01cb554c95f5e918f350e17bf63297458e95b0ea694e3c23bda4b59342",
+  "after": "82f760998d13d000cc385457d0e14c623f2023c347ad6e3b71b16e1a90228cd3",
+  "changes": [
+    {
+      "change": "release-date",
+      "version": "0.0.1-dev.12",
+      "before": "2026-11-15",
+      "after": "2026-12-20"
+    },
+    {
+      "change": "release-amended",
+      "version": "0.0.1-dev.12",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "187b62ed28f38e00748145e98973ed4fc499a626",
+          "after": "42d96fd44f0650ec67ecaa20ad080f5d3e3f2e15"
+        }
+      ]
+    }
+  ]
+}

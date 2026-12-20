@@ -1,0 +1,31 @@
+{
+  "id": "26101c834232f25672d7",
+  "kind": "changed",
+  "project": "ac37d9df-e920-46fd-9cdf-db16c96338e0",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Hawk3ye",
+  "observed_at": "2026-12-20T12:23:26Z",
+  "before": "311be5494999d8d621fcf5afd8dc8120739ff4162fe213057e4cf9f78d995161",
+  "after": "1e52637889b1c26486ec3a568300573fcd28f4246860b1f0b0379b3f3952fa06",
+  "changes": [
+    {
+      "change": "release-date",
+      "version": "0.521-dev.6",
+      "before": "2026-11-15",
+      "after": "2026-12-20"
+    },
+    {
+      "change": "release-amended",
+      "version": "0.521-dev.6",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "187b62ed28f38e00748145e98973ed4fc499a626",
+          "after": "42d96fd44f0650ec67ecaa20ad080f5d3e3f2e15"
+        }
+      ]
+    }
+  ]
+}

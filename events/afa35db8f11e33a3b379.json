@@ -1,0 +1,31 @@
+{
+  "id": "afa35db8f11e33a3b379",
+  "kind": "changed",
+  "project": "77a5e247-6e75-4507-a97a-7d849744446d",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Cod3x",
+  "observed_at": "2026-12-20T12:23:26Z",
+  "before": "9702ef214ebacbf8f48ab48ce0307741c129a0d422c3794dfd65c09120bfbd34",
+  "after": "eeb02f3ff1d22c683cc51f192c45e6bdb4ded48d17bb835c2487ae54193d97b8",
+  "changes": [
+    {
+      "change": "release-date",
+      "version": "1.1-dev.8",
+      "before": "2026-11-15",
+      "after": "2026-12-20"
+    },
+    {
+      "change": "release-amended",
+      "version": "1.1-dev.8",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "187b62ed28f38e00748145e98973ed4fc499a626",
+          "after": "42d96fd44f0650ec67ecaa20ad080f5d3e3f2e15"
+        }
+      ]
+    }
+  ]
+}

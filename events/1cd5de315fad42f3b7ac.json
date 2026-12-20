@@ -1,0 +1,31 @@
+{
+  "id": "1cd5de315fad42f3b7ac",
+  "kind": "changed",
+  "project": "5e11d08b-461f-463d-86c0-c247cec63714",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "P37z",
+  "observed_at": "2026-12-20T12:23:26Z",
+  "before": "f3725a43fa476a6fda64f53db7bb4944102edac4b8ae17776d16ef9c92bc2533",
+  "after": "278462758fb2cd1182f8c54dd66015278b514596337d4e3fb3b119e7d69c33a3",
+  "changes": [
+    {
+      "change": "release-date",
+      "version": "0.0.1-dev.6",
+      "before": "2026-11-15",
+      "after": "2026-12-20"
+    },
+    {
+      "change": "release-amended",
+      "version": "0.0.1-dev.6",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "187b62ed28f38e00748145e98973ed4fc499a626",
+          "after": "42d96fd44f0650ec67ecaa20ad080f5d3e3f2e15"
+        }
+      ]
+    }
+  ]
+}

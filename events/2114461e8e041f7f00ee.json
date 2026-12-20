@@ -1,0 +1,31 @@
+{
+  "id": "2114461e8e041f7f00ee",
+  "kind": "changed",
+  "project": "e371b89c-7cc6-4cb3-a9f4-425b31afd855",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Talk To The H4ND",
+  "observed_at": "2026-12-20T12:23:26Z",
+  "before": "ffd777e5426fd0046fcc2392c70f2d8ba8e694b0aad339384c94c1a713a3f155",
+  "after": "ac98b38243786f1990327c708ae15e068e4293f848c4af59ac5d8f7f1c9bedb5",
+  "changes": [
+    {
+      "change": "release-date",
+      "version": "0.0.1-dev.8",
+      "before": "2026-11-15",
+      "after": "2026-12-20"
+    },
+    {
+      "change": "release-amended",
+      "version": "0.0.1-dev.8",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "187b62ed28f38e00748145e98973ed4fc499a626",
+          "after": "42d96fd44f0650ec67ecaa20ad080f5d3e3f2e15"
+        }
+      ]
+    }
+  ]
+}

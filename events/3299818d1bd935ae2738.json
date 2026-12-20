@@ -1,0 +1,31 @@
+{
+  "id": "3299818d1bd935ae2738",
+  "kind": "changed",
+  "project": "d5424da4-bc27-4833-8758-4a1c14ffff03",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Baldurwind",
+  "observed_at": "2026-12-20T12:23:26Z",
+  "before": "54b1cd39ca08db891bdbe05579967adab717da98713b2a62e0eeb37477ccbba9",
+  "after": "5896933b259491a29d37eea1cab29792387a8dce5b9482748cf3051bf5f0f855",
+  "changes": [
+    {
+      "change": "release-date",
+      "version": "0.1.2-dev.4",
+      "before": "2026-11-15",
+      "after": "2026-12-20"
+    },
+    {
+      "change": "release-amended",
+      "version": "0.1.2-dev.4",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "187b62ed28f38e00748145e98973ed4fc499a626",
+          "after": "42d96fd44f0650ec67ecaa20ad080f5d3e3f2e15"
+        }
+      ]
+    }
+  ]
+}

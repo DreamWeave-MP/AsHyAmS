@@ -1,0 +1,31 @@
+{
+  "id": "d320b7af5d9cf9cf8f2f",
+  "kind": "changed",
+  "project": "0e93a788-e6a0-4bb2-b0f4-d803622bf642",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Horiz0n",
+  "observed_at": "2026-12-20T12:23:26Z",
+  "before": "edf6a27afdbfc25e4ec9a7f7688d3ea17ff1728f2f490653aff65c56bf26d9d6",
+  "after": "06fcb788579308b7e08409e747ccce39c000a93ee471538e973e6ab1ae7acced",
+  "changes": [
+    {
+      "change": "release-date",
+      "version": "1.5-dev.0",
+      "before": "2026-11-15",
+      "after": "2026-12-20"
+    },
+    {
+      "change": "release-amended",
+      "version": "1.5-dev.0",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "187b62ed28f38e00748145e98973ed4fc499a626",
+          "after": "42d96fd44f0650ec67ecaa20ad080f5d3e3f2e15"
+        }
+      ]
+    }
+  ]
+}

@@ -9,20 +9,20 @@
     "status": "active",
     "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/flextag/",
     "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/ed77443e-a232-4eee-839d-427c515a358b.json",
-    "manifest_sha256": "fda804c86dd7c04b7810e01b3e235bca6c30fa804cd08aaef69a4b3ef3fc2694",
-    "updated": "2026-11-15",
+    "manifest_sha256": "4f31ddc17a82b76f8eebf126a0c88c61d8fc1ef97037289dc6bc6b747f6898dc",
+    "updated": "2026-12-20",
     "channels": {
       "development": "1.0.2-dev.3"
     }
   },
-  "advertised_sha256": "fda804c86dd7c04b7810e01b3e235bca6c30fa804cd08aaef69a4b3ef3fc2694",
-  "ingested_sha256": "fda804c86dd7c04b7810e01b3e235bca6c30fa804cd08aaef69a4b3ef3fc2694",
+  "advertised_sha256": "4f31ddc17a82b76f8eebf126a0c88c61d8fc1ef97037289dc6bc6b747f6898dc",
+  "ingested_sha256": "4f31ddc17a82b76f8eebf126a0c88c61d8fc1ef97037289dc6bc6b747f6898dc",
   "rejected": null,
   "health": "current",
   "problem": null,
   "media": null,
   "first_observed": "2026-09-30T01:45:06Z",
-  "last_changed": "2026-11-16T06:34:24Z",
-  "last_attempt": "2026-12-20T05:06:14Z",
-  "last_success": "2026-12-20T05:06:14Z"
+  "last_changed": "2026-12-20T12:23:26Z",
+  "last_attempt": "2026-12-20T12:23:26Z",
+  "last_success": "2026-12-20T12:23:26Z"
 }

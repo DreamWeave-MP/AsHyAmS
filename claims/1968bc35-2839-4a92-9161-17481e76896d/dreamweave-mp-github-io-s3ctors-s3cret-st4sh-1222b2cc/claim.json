@@ -9,20 +9,20 @@
     "status": "active",
     "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/chim_climbing/",
     "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/1968bc35-2839-4a92-9161-17481e76896d.json",
-    "manifest_sha256": "ff0a03325eef4764b41ce04f0b53da46fb6f07087d7750c65e08b4f211396b8d",
-    "updated": "2026-11-15",
+    "manifest_sha256": "f929a9aa767d0b181db3b74b35327cc4a20159b7f68ef27d59cbc0d9bcf6dc88",
+    "updated": "2026-12-20",
     "channels": {
       "development": "0.511-dev.6"
     }
   },
-  "advertised_sha256": "ff0a03325eef4764b41ce04f0b53da46fb6f07087d7750c65e08b4f211396b8d",
-  "ingested_sha256": "ff0a03325eef4764b41ce04f0b53da46fb6f07087d7750c65e08b4f211396b8d",
+  "advertised_sha256": "f929a9aa767d0b181db3b74b35327cc4a20159b7f68ef27d59cbc0d9bcf6dc88",
+  "ingested_sha256": "f929a9aa767d0b181db3b74b35327cc4a20159b7f68ef27d59cbc0d9bcf6dc88",
   "rejected": null,
   "health": "current",
   "problem": null,
   "media": null,
   "first_observed": "2026-09-30T01:45:06Z",
-  "last_changed": "2026-11-16T06:34:24Z",
-  "last_attempt": "2026-12-20T05:06:14Z",
-  "last_success": "2026-12-20T05:06:14Z"
+  "last_changed": "2026-12-20T12:23:26Z",
+  "last_attempt": "2026-12-20T12:23:26Z",
+  "last_success": "2026-12-20T12:23:26Z"
 }
