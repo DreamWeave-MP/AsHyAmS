@@ -1,0 +1,31 @@
+{
+  "id": "56ed79cdc72489fbaddc",
+  "kind": "changed",
+  "project": "28030d08-79fc-4aeb-aa6f-69e8ebd0940b",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "S3maphore",
+  "observed_at": "2026-12-21T15:29:42Z",
+  "before": "20ddda25e1016adf8c206d91895a272a22901d15b3f5dec8aa9154973c383354",
+  "after": "f7116014dc42a3700e66ce2a7319a28e18900932471d080a4fff49aa60cb96ee",
+  "changes": [
+    {
+      "change": "release-date",
+      "version": "0.9631-dev.33",
+      "before": "2026-12-20",
+      "after": "2026-12-21"
+    },
+    {
+      "change": "release-amended",
+      "version": "0.9631-dev.33",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "42d96fd44f0650ec67ecaa20ad080f5d3e3f2e15",
+          "after": "05c6cf2cfc920095e3d9e7582fc7daae6294e8dc"
+        }
+      ]
+    }
+  ]
+}

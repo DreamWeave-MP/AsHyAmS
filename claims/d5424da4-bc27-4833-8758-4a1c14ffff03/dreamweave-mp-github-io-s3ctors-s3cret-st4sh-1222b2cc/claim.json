@@ -9,20 +9,20 @@
     "status": "active",
     "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/baldurwind/",
     "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/d5424da4-bc27-4833-8758-4a1c14ffff03.json",
-    "manifest_sha256": "5896933b259491a29d37eea1cab29792387a8dce5b9482748cf3051bf5f0f855",
-    "updated": "2026-12-20",
+    "manifest_sha256": "fee4088bfcc6bde6e8dbb0929063da28b5ab7a127485510e6eb4f410454fce5b",
+    "updated": "2026-12-21",
     "channels": {
       "development": "0.1.2-dev.4"
     }
   },
-  "advertised_sha256": "5896933b259491a29d37eea1cab29792387a8dce5b9482748cf3051bf5f0f855",
-  "ingested_sha256": "5896933b259491a29d37eea1cab29792387a8dce5b9482748cf3051bf5f0f855",
+  "advertised_sha256": "fee4088bfcc6bde6e8dbb0929063da28b5ab7a127485510e6eb4f410454fce5b",
+  "ingested_sha256": "fee4088bfcc6bde6e8dbb0929063da28b5ab7a127485510e6eb4f410454fce5b",
   "rejected": null,
   "health": "current",
   "problem": null,
   "media": null,
   "first_observed": "2026-09-30T01:45:06Z",
-  "last_changed": "2026-12-20T12:23:26Z",
-  "last_attempt": "2026-12-21T05:44:42Z",
-  "last_success": "2026-12-21T05:44:42Z"
+  "last_changed": "2026-12-21T15:29:42Z",
+  "last_attempt": "2026-12-21T15:29:42Z",
+  "last_success": "2026-12-21T15:29:42Z"
 }

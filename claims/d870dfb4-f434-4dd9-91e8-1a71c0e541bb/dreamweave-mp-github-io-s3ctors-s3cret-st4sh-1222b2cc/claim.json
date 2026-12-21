@@ -9,20 +9,20 @@
     "status": "active",
     "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/visual_soulgems/",
     "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/d870dfb4-f434-4dd9-91e8-1a71c0e541bb.json",
-    "manifest_sha256": "58d87b0ac1eeb56d575d6bc65317645a74764726242b97325340e4851206e604",
-    "updated": "2026-12-20",
+    "manifest_sha256": "6b15c2501533899550cfaac263016dcce28b3e7fe120599b583f89ac2fbd26b4",
+    "updated": "2026-12-21",
     "channels": {
       "development": "1.2-dev.5"
     }
   },
-  "advertised_sha256": "58d87b0ac1eeb56d575d6bc65317645a74764726242b97325340e4851206e604",
-  "ingested_sha256": "58d87b0ac1eeb56d575d6bc65317645a74764726242b97325340e4851206e604",
+  "advertised_sha256": "6b15c2501533899550cfaac263016dcce28b3e7fe120599b583f89ac2fbd26b4",
+  "ingested_sha256": "6b15c2501533899550cfaac263016dcce28b3e7fe120599b583f89ac2fbd26b4",
   "rejected": null,
   "health": "current",
   "problem": null,
   "media": null,
   "first_observed": "2026-09-30T01:45:06Z",
-  "last_changed": "2026-12-20T12:23:26Z",
-  "last_attempt": "2026-12-21T05:44:42Z",
-  "last_success": "2026-12-21T05:44:42Z"
+  "last_changed": "2026-12-21T15:29:42Z",
+  "last_attempt": "2026-12-21T15:29:42Z",
+  "last_success": "2026-12-21T15:29:42Z"
 }

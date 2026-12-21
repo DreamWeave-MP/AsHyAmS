@@ -1,0 +1,37 @@
+{
+  "id": "e685d7e96af63758d8b0",
+  "kind": "changed",
+  "project": "81abbe84-b6ae-4104-96e7-d993fae68ae5",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Static Switching System",
+  "observed_at": "2026-12-21T15:29:42Z",
+  "before": "c261e27de995fbf777af2c537961b73a6b420d70ea0b8c57f524de5614616108",
+  "after": "f01c3e2ec09be202d2a9fc470c661266dbf64a4914ec86e03e0631cd2f840e88",
+  "changes": [
+    {
+      "change": "release-date",
+      "version": "1.2-dev.0",
+      "before": "2026-12-20",
+      "after": "2026-12-21"
+    },
+    {
+      "change": "release-amended",
+      "version": "1.2-dev.0",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "artifact-digest",
+          "artifact": "flat",
+          "before": "c066b6eb883cd3aa9a55ec763e0d7d3c2ecfc8ebf9b55e67c221e5cb2da1b853",
+          "after": "8fef63c69a08e4e8c8cb3e84a0b9e13e8d6bafdf2489ccd8e4ff854d070d6869"
+        },
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "42d96fd44f0650ec67ecaa20ad080f5d3e3f2e15",
+          "after": "05c6cf2cfc920095e3d9e7582fc7daae6294e8dc"
+        }
+      ]
+    }
+  ]
+}

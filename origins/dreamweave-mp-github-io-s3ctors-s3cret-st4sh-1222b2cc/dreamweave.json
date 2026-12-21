@@ -15,8 +15,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/horiz0n/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/0e93a788-e6a0-4bb2-b0f4-d803622bf642.json",
-      "manifest_sha256": "06fcb788579308b7e08409e747ccce39c000a93ee471538e973e6ab1ae7acced",
-      "updated": "2026-12-20",
+      "manifest_sha256": "f1bea7d08cb1922a3244ee8de78f08aeb67583d848c863b8e832d413a9464b9b",
+      "updated": "2026-12-21",
       "channels": {
         "development": "1.5-dev.0",
         "stable": "1.4"
@@ -30,8 +30,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/s3ui/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/185c3128-dbeb-46e2-8aec-05438a497124.json",
-      "manifest_sha256": "84f96c685911ef2b323e51ca7b10437f5819b35d7d0da6ad1590fd374d27ea52",
-      "updated": "2026-12-20",
+      "manifest_sha256": "384ab3829e34a7fe78c3b7cde9016ed67317b4b7234cdd2313b59ad4c798c7fa",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.0.1-dev.138"
       }
@@ -44,8 +44,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/chim_climbing/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/1968bc35-2839-4a92-9161-17481e76896d.json",
-      "manifest_sha256": "f929a9aa767d0b181db3b74b35327cc4a20159b7f68ef27d59cbc0d9bcf6dc88",
-      "updated": "2026-12-20",
+      "manifest_sha256": "67f3bcc1ed34a0bdc546d512f08d4422e4d93338468cc694874064b2c79e84e0",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.511-dev.6"
       }
@@ -58,8 +58,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/t4rg3t5/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/2480cc49-8743-4fb2-854c-2073513049c8.json",
-      "manifest_sha256": "76ba6ab504f348072867905ff6e59d8c67d9c4843170f0c9f5c356083a5f26e6",
-      "updated": "2026-12-20",
+      "manifest_sha256": "fe6ff8f04f59997de672750463f48a67aad23113aa4890a8e7744f6d60b36e5d",
+      "updated": "2026-12-21",
       "channels": {
         "development": "1.01-dev.14"
       }
@@ -72,8 +72,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/s3maphore/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/28030d08-79fc-4aeb-aa6f-69e8ebd0940b.json",
-      "manifest_sha256": "20ddda25e1016adf8c206d91895a272a22901d15b3f5dec8aa9154973c383354",
-      "updated": "2026-12-20",
+      "manifest_sha256": "f7116014dc42a3700e66ce2a7319a28e18900932471d080a4fff49aa60cb96ee",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.9631-dev.33"
       }
@@ -86,8 +86,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/starwind_map_expansion/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/4d0348b2-0622-44d4-a4ef-114380d8912b.json",
-      "manifest_sha256": "73b96dcf16f64a3f1b7d8680afd5f7b6ed308ec5483e77c65ee8785a27613033",
-      "updated": "2026-12-20",
+      "manifest_sha256": "b9ec71209e1170be1d16c8aea245cdf9ca3c40a7a7d0417e82a2971c01ad75c7",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.0.1-dev.3"
       }
@@ -100,8 +100,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/monochrome_ui_supplement/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/56f73f30-68f8-4a06-aff7-9d81b7312a61.json",
-      "manifest_sha256": "5fb662578e9334a1489fb066c77a35d2906f7e285158af2e0eee5c669f749bfb",
-      "updated": "2026-12-20",
+      "manifest_sha256": "3a8d546d5c1f063a3f97cbba03e1e58587382fd91b659b843ab5568548acbb0f",
+      "updated": "2026-12-21",
       "channels": {
         "development": "1.1-dev.7"
       }
@@ -114,8 +114,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/sw_merged/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/5c86240d-5bf6-4095-a479-59dcaa723853.json",
-      "manifest_sha256": "a43a81b4c1efa8b748481099fc553ac52f01d6b2da5b1b4e1b984677e241b675",
-      "updated": "2026-12-20",
+      "manifest_sha256": "a39f98ff3b240fbe031a3732793c922c99e222bd2464b977d36fe61ba4a320fb",
+      "updated": "2026-12-21",
       "channels": {
         "development": "1.01-dev.6"
       }
@@ -128,8 +128,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/p37z/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/5e11d08b-461f-463d-86c0-c247cec63714.json",
-      "manifest_sha256": "278462758fb2cd1182f8c54dd66015278b514596337d4e3fb3b119e7d69c33a3",
-      "updated": "2026-12-20",
+      "manifest_sha256": "bb9dae0eb519511a8453422f57a4f20c0ca06f7ac2beefcd738de7493c53b8b4",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.0.1-dev.6"
       }
@@ -142,10 +142,10 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/cod3x/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/77a5e247-6e75-4507-a97a-7d849744446d.json",
-      "manifest_sha256": "eeb02f3ff1d22c683cc51f192c45e6bdb4ded48d17bb835c2487ae54193d97b8",
-      "updated": "2026-12-20",
+      "manifest_sha256": "0e2db2a8570c5edf2fb10df3a162b1429017a18d474d87729c7d6847f43310c7",
+      "updated": "2026-12-21",
       "channels": {
-        "development": "1.1-dev.8"
+        "development": "1.1-dev.9"
       }
     },
     {
@@ -156,8 +156,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/static_switching_system/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/81abbe84-b6ae-4104-96e7-d993fae68ae5.json",
-      "manifest_sha256": "c261e27de995fbf777af2c537961b73a6b420d70ea0b8c57f524de5614616108",
-      "updated": "2026-12-20",
+      "manifest_sha256": "f01c3e2ec09be202d2a9fc470c661266dbf64a4914ec86e03e0631cd2f840e88",
+      "updated": "2026-12-21",
       "channels": {
         "development": "1.2-dev.0",
         "stable": "1.1"
@@ -171,8 +171,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/s4v3r/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/85f9afe2-54ff-44ee-a40a-0098f7ea1ac0.json",
-      "manifest_sha256": "27a2ea14244418eadf2aea593efd7d19e1ff70998b46fec3b65543b3ecd4fbde",
-      "updated": "2026-12-20",
+      "manifest_sha256": "b899e5160f725b72dd42a06710d934590306f8fd7c1b9a19974df72a5ed1d164",
+      "updated": "2026-12-21",
       "channels": {
         "development": "1.51-dev.5"
       }
@@ -185,8 +185,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/pr0f1l3r/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/89b83222-696a-4b0b-b243-98c44b863ff0.json",
-      "manifest_sha256": "b1c26e88b029a8690566ae644acd18cb6ee5e220e660b437c3901c54d13e110a",
-      "updated": "2026-12-20",
+      "manifest_sha256": "08f725b1a38857b9df9e65e7e3ace7769bea1992021719f78026f1c51e822e95",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.0.1-dev.16"
       }
@@ -199,8 +199,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dr1p/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/8d411c5d-fb05-41aa-9025-b9a60f4ccc33.json",
-      "manifest_sha256": "7e4b63a2e854446e8ab1f183fd46ff2dd37d1a2806330dd7f09a8b3b62aecd09",
-      "updated": "2026-12-20",
+      "manifest_sha256": "6d2f72d2d90b7a2a7a89a62ab3a734191570caafb9a153c260fe338a65dfc34e",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.0.1-dev.47"
       }
@@ -213,8 +213,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/i_am_basket/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/9730fd78-f0d6-4c0f-bc15-51a571c43899.json",
-      "manifest_sha256": "a5681e0278867d17ebd4f234d7cbc601e7104c52e08825c5baf50ab9f6ba72f5",
-      "updated": "2026-12-20",
+      "manifest_sha256": "d23b6028e0f8d82369d58452a1dffeb279f5c988c909993bff48311c9ac6b9f5",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.0.1-dev.3"
       }
@@ -227,8 +227,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/fargoth_assassins/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/9d492d12-1bd3-4b70-afbf-29aadbe64bed.json",
-      "manifest_sha256": "a3b9a2eab6033c96e8c288ec3caadd6dac90882c0dfcd4ec7fab640b5804995b",
-      "updated": "2026-12-20",
+      "manifest_sha256": "f7560c2e1ea3c80ec23709ef2f628d4718d2484f1ef763b6f1e95d76270f3a19",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.6-dev.5"
       }
@@ -241,8 +241,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/starwind_pvp/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/a0ae5b47-703f-4013-b5ed-3e3bf234fd66.json",
-      "manifest_sha256": "25bc66746701b2b81bddb3ce81071ee967e2ad80d5a359a2a98aeb2208d87340",
-      "updated": "2026-12-20",
+      "manifest_sha256": "acefef645646fcf7b51f138285323d1da63309b3a11267c3b7501bb92fde9c9e",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.2-dev.4"
       }
@@ -255,8 +255,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/sh4des/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/a9796e0f-2e06-402b-b1c5-c80a8bda1096.json",
-      "manifest_sha256": "82f760998d13d000cc385457d0e14c623f2023c347ad6e3b71b16e1a90228cd3",
-      "updated": "2026-12-20",
+      "manifest_sha256": "af7746004dede04b126c0f3277b0d6adf4d04d39e1bee79101674c07f4279ee0",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.0.1-dev.12"
       }
@@ -269,8 +269,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/hawk3ye/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/ac37d9df-e920-46fd-9cdf-db16c96338e0.json",
-      "manifest_sha256": "1e52637889b1c26486ec3a568300573fcd28f4246860b1f0b0379b3f3952fa06",
-      "updated": "2026-12-20",
+      "manifest_sha256": "946d10fa54ae2da351fefbd6863474267fdd0c68f9aca7d751bb7dc8f85bc6ad",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.521-dev.6"
       }
@@ -283,8 +283,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/luamics/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/bfeb1441-8280-4804-9abc-398f27ce805e.json",
-      "manifest_sha256": "e1fc162168c8989aa25e9c86f91be8f57d87fdf73531cdb052d8efe979785920",
-      "updated": "2026-12-20",
+      "manifest_sha256": "aca9425b2ac0ff150ec8510740d3da8be690de9a250a8179170221f9133cd292",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.2-dev.4"
       }
@@ -297,8 +297,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/crass_nav/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/cbd85ee7-f08c-4633-8efd-82394f437807.json",
-      "manifest_sha256": "47ad2db6903cc0ee9418aa8c1bc714adaef07b3f064cf30f6f83dbe631fce15e",
-      "updated": "2026-12-20",
+      "manifest_sha256": "415e659353de1c74dcc190a677d17ad2e0b616387e11c09f102e4d0e3a82608a",
+      "updated": "2026-12-21",
       "channels": {
         "development": "1.1-dev.7"
       }
@@ -311,10 +311,10 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/h3lp_yours3lf/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/cd195eb1-05e3-4982-bba0-2e23abd9acec.json",
-      "manifest_sha256": "e907be8492eadceea616d14137ecfedde4e59a62a38cffb912dc169c7b97cdf2",
-      "updated": "2026-12-20",
+      "manifest_sha256": "ca81fa74f61b73deb022b60011e9f45b9e785a994fa5b8ae87103c2281568456",
+      "updated": "2026-12-21",
       "channels": {
-        "development": "0.821-dev.73"
+        "development": "0.821-dev.92"
       }
     },
     {
@@ -325,8 +325,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/birr/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/cfebb85d-0200-43aa-91f4-843b0c50cb44.json",
-      "manifest_sha256": "a6c2768abeee0d79492a7602d1ef8cbd0c022c521682eaf01e24216ce6684c3b",
-      "updated": "2026-12-20",
+      "manifest_sha256": "8dfabd212c88d4371383aa9563502df6893e1c0ce1c20fd1745530ac5229e382",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.821-dev.6"
       }
@@ -339,8 +339,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/chim_2090/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/d2c0f0bd-19c0-4df2-b899-62690a8212f9.json",
-      "manifest_sha256": "336d94974e8837b545ce77ffed9f1eb05a09aaf863f51f772bcf9d8345bfe073",
-      "updated": "2026-12-20",
+      "manifest_sha256": "4925bb4e8d02a1ae05205e0f6c731265e231804a958a08c6df0c6f3650873141",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.0.1-dev.23"
       }
@@ -353,8 +353,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/baldurwind/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/d5424da4-bc27-4833-8758-4a1c14ffff03.json",
-      "manifest_sha256": "5896933b259491a29d37eea1cab29792387a8dce5b9482748cf3051bf5f0f855",
-      "updated": "2026-12-20",
+      "manifest_sha256": "fee4088bfcc6bde6e8dbb0929063da28b5ab7a127485510e6eb4f410454fce5b",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.1.2-dev.4"
       }
@@ -367,8 +367,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/visual_soulgems/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/d870dfb4-f434-4dd9-91e8-1a71c0e541bb.json",
-      "manifest_sha256": "58d87b0ac1eeb56d575d6bc65317645a74764726242b97325340e4851206e604",
-      "updated": "2026-12-20",
+      "manifest_sha256": "6b15c2501533899550cfaac263016dcce28b3e7fe120599b583f89ac2fbd26b4",
+      "updated": "2026-12-21",
       "channels": {
         "development": "1.2-dev.5"
       }
@@ -381,8 +381,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/ui_modes_slim/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/e0b8dda4-42d9-4e31-bf3f-43be964038db.json",
-      "manifest_sha256": "4c87072d40028b9873411507360f8c27eadd8f36295797e80880c82e0feb0740",
-      "updated": "2026-12-20",
+      "manifest_sha256": "14ac6fdbb53e7db71c5b6194d1afc9c27ca7909925c216f4c9d706e8554a1899",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.2-dev.5"
       }
@@ -395,8 +395,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/talk_to_the_hand/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/e371b89c-7cc6-4cb3-a9f4-425b31afd855.json",
-      "manifest_sha256": "ac98b38243786f1990327c708ae15e068e4293f848c4af59ac5d8f7f1c9bedb5",
-      "updated": "2026-12-20",
+      "manifest_sha256": "adb71cd451dfeae3db0882a706de59211231d96993ee013c0205749bf7556376",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.0.1-dev.8"
       }
@@ -409,8 +409,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/toolgun/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/ec13bb40-584e-45e6-aabc-b426ea6833a3.json",
-      "manifest_sha256": "1459a8cc2f45493a66a15c3900dee532b3dd0db658f9d8a138d5e7754b7a2aff",
-      "updated": "2026-12-20",
+      "manifest_sha256": "4b022dd2898fd9591adc14aacc680ab46669e1afd214b012ac94c0430df5cb71",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.1.1-dev.5"
       }
@@ -423,8 +423,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/flextag/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/ed77443e-a232-4eee-839d-427c515a358b.json",
-      "manifest_sha256": "4f31ddc17a82b76f8eebf126a0c88c61d8fc1ef97037289dc6bc6b747f6898dc",
-      "updated": "2026-12-20",
+      "manifest_sha256": "b39797146cd3cba50157038e552e5a391ed10c024f670bf569a0171417d3d8d6",
+      "updated": "2026-12-21",
       "channels": {
         "development": "1.0.2-dev.3"
       }
@@ -437,8 +437,8 @@
       "status": "active",
       "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/transmog/",
       "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/f1a9f346-fdc3-4b71-b9bb-d06022c6f145.json",
-      "manifest_sha256": "ef17e9a44ae1d6ae17e332b7b332ff4ad14563ee4c9dc761439567197d3bb6e8",
-      "updated": "2026-12-20",
+      "manifest_sha256": "f23173e90706c72124d4159c394308746a5fbc886053c7a97ec7e08478137192",
+      "updated": "2026-12-21",
       "channels": {
         "development": "0.7-dev.11"
       }

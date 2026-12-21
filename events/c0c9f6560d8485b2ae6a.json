@@ -1,0 +1,31 @@
+{
+  "id": "c0c9f6560d8485b2ae6a",
+  "kind": "changed",
+  "project": "bfeb1441-8280-4804-9abc-398f27ce805e",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Luamics",
+  "observed_at": "2026-12-21T15:29:42Z",
+  "before": "e1fc162168c8989aa25e9c86f91be8f57d87fdf73531cdb052d8efe979785920",
+  "after": "aca9425b2ac0ff150ec8510740d3da8be690de9a250a8179170221f9133cd292",
+  "changes": [
+    {
+      "change": "release-date",
+      "version": "0.2-dev.4",
+      "before": "2026-12-20",
+      "after": "2026-12-21"
+    },
+    {
+      "change": "release-amended",
+      "version": "0.2-dev.4",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "42d96fd44f0650ec67ecaa20ad080f5d3e3f2e15",
+          "after": "05c6cf2cfc920095e3d9e7582fc7daae6294e8dc"
+        }
+      ]
+    }
+  ]
+}

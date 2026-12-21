@@ -9,20 +9,20 @@
     "status": "active",
     "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/fargoth_assassins/",
     "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/9d492d12-1bd3-4b70-afbf-29aadbe64bed.json",
-    "manifest_sha256": "a3b9a2eab6033c96e8c288ec3caadd6dac90882c0dfcd4ec7fab640b5804995b",
-    "updated": "2026-12-20",
+    "manifest_sha256": "f7560c2e1ea3c80ec23709ef2f628d4718d2484f1ef763b6f1e95d76270f3a19",
+    "updated": "2026-12-21",
     "channels": {
       "development": "0.6-dev.5"
     }
   },
-  "advertised_sha256": "a3b9a2eab6033c96e8c288ec3caadd6dac90882c0dfcd4ec7fab640b5804995b",
-  "ingested_sha256": "a3b9a2eab6033c96e8c288ec3caadd6dac90882c0dfcd4ec7fab640b5804995b",
+  "advertised_sha256": "f7560c2e1ea3c80ec23709ef2f628d4718d2484f1ef763b6f1e95d76270f3a19",
+  "ingested_sha256": "f7560c2e1ea3c80ec23709ef2f628d4718d2484f1ef763b6f1e95d76270f3a19",
   "rejected": null,
   "health": "current",
   "problem": null,
   "media": null,
   "first_observed": "2026-09-30T01:45:06Z",
-  "last_changed": "2026-12-20T12:23:26Z",
-  "last_attempt": "2026-12-21T05:44:42Z",
-  "last_success": "2026-12-21T05:44:42Z"
+  "last_changed": "2026-12-21T15:29:42Z",
+  "last_attempt": "2026-12-21T15:29:42Z",
+  "last_success": "2026-12-21T15:29:42Z"
 }

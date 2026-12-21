@@ -9,20 +9,20 @@
     "status": "active",
     "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/starwind_pvp/",
     "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/a0ae5b47-703f-4013-b5ed-3e3bf234fd66.json",
-    "manifest_sha256": "25bc66746701b2b81bddb3ce81071ee967e2ad80d5a359a2a98aeb2208d87340",
-    "updated": "2026-12-20",
+    "manifest_sha256": "acefef645646fcf7b51f138285323d1da63309b3a11267c3b7501bb92fde9c9e",
+    "updated": "2026-12-21",
     "channels": {
       "development": "0.2-dev.4"
     }
   },
-  "advertised_sha256": "25bc66746701b2b81bddb3ce81071ee967e2ad80d5a359a2a98aeb2208d87340",
-  "ingested_sha256": "25bc66746701b2b81bddb3ce81071ee967e2ad80d5a359a2a98aeb2208d87340",
+  "advertised_sha256": "acefef645646fcf7b51f138285323d1da63309b3a11267c3b7501bb92fde9c9e",
+  "ingested_sha256": "acefef645646fcf7b51f138285323d1da63309b3a11267c3b7501bb92fde9c9e",
   "rejected": null,
   "health": "current",
   "problem": null,
   "media": null,
   "first_observed": "2026-09-30T01:45:06Z",
-  "last_changed": "2026-12-20T12:23:26Z",
-  "last_attempt": "2026-12-21T05:44:42Z",
-  "last_success": "2026-12-21T05:44:42Z"
+  "last_changed": "2026-12-21T15:29:42Z",
+  "last_attempt": "2026-12-21T15:29:42Z",
+  "last_success": "2026-12-21T15:29:42Z"
 }

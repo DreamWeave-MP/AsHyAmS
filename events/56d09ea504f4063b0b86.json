@@ -1,0 +1,39 @@
+{
+  "id": "56d09ea504f4063b0b86",
+  "kind": "changed",
+  "project": "cd195eb1-05e3-4982-bba0-2e23abd9acec",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "H3lp Yours3lf",
+  "observed_at": "2026-12-21T15:29:42Z",
+  "before": "e907be8492eadceea616d14137ecfedde4e59a62a38cffb912dc169c7b97cdf2",
+  "after": "ca81fa74f61b73deb022b60011e9f45b9e785a994fa5b8ae87103c2281568456",
+  "changes": [
+    {
+      "change": "channel-head",
+      "channel": "development",
+      "before": "0.821-dev.73",
+      "after": "0.821-dev.92",
+      "changes": [
+        {
+          "change": "artifact-size",
+          "artifact": "flat",
+          "before": 49579807,
+          "after": 50614118
+        }
+      ]
+    },
+    {
+      "change": "release-added",
+      "version": "0.821-dev.92",
+      "channel": "development",
+      "date": "2026-12-21",
+      "status": "available",
+      "notes": null
+    },
+    {
+      "change": "release-removed",
+      "version": "0.821-dev.73",
+      "channel": "development"
+    }
+  ]
+}

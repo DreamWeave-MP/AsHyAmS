@@ -9,20 +9,20 @@
     "status": "active",
     "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/starwind_map_expansion/",
     "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/4d0348b2-0622-44d4-a4ef-114380d8912b.json",
-    "manifest_sha256": "73b96dcf16f64a3f1b7d8680afd5f7b6ed308ec5483e77c65ee8785a27613033",
-    "updated": "2026-12-20",
+    "manifest_sha256": "b9ec71209e1170be1d16c8aea245cdf9ca3c40a7a7d0417e82a2971c01ad75c7",
+    "updated": "2026-12-21",
     "channels": {
       "development": "0.0.1-dev.3"
     }
   },
-  "advertised_sha256": "73b96dcf16f64a3f1b7d8680afd5f7b6ed308ec5483e77c65ee8785a27613033",
-  "ingested_sha256": "73b96dcf16f64a3f1b7d8680afd5f7b6ed308ec5483e77c65ee8785a27613033",
+  "advertised_sha256": "b9ec71209e1170be1d16c8aea245cdf9ca3c40a7a7d0417e82a2971c01ad75c7",
+  "ingested_sha256": "b9ec71209e1170be1d16c8aea245cdf9ca3c40a7a7d0417e82a2971c01ad75c7",
   "rejected": null,
   "health": "current",
   "problem": null,
   "media": null,
   "first_observed": "2026-09-30T01:45:06Z",
-  "last_changed": "2026-12-20T12:23:26Z",
-  "last_attempt": "2026-12-21T05:44:42Z",
-  "last_success": "2026-12-21T05:44:42Z"
+  "last_changed": "2026-12-21T15:29:42Z",
+  "last_attempt": "2026-12-21T15:29:42Z",
+  "last_success": "2026-12-21T15:29:42Z"
 }

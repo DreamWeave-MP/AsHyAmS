@@ -34,12 +34,12 @@
     {
       "version": "0.2-dev.5",
       "channel": "development",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "status": "available",
       "source": {
         "repository": "https://github.com/DreamWeave-MP/S3ctors-S3cret-St4sh",
         "release": "development",
-        "revision": "42d96fd44f0650ec67ecaa20ad080f5d3e3f2e15"
+        "revision": "05c6cf2cfc920095e3d9e7582fc7daae6294e8dc"
       },
       "runtimes": {
         "openmw": "*"

@@ -1,0 +1,31 @@
+{
+  "id": "2ec4efc7aaf6e03e4b53",
+  "kind": "changed",
+  "project": "185c3128-dbeb-46e2-8aec-05438a497124",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "S3ui",
+  "observed_at": "2026-12-21T15:29:42Z",
+  "before": "84f96c685911ef2b323e51ca7b10437f5819b35d7d0da6ad1590fd374d27ea52",
+  "after": "384ab3829e34a7fe78c3b7cde9016ed67317b4b7234cdd2313b59ad4c798c7fa",
+  "changes": [
+    {
+      "change": "release-date",
+      "version": "0.0.1-dev.138",
+      "before": "2026-12-20",
+      "after": "2026-12-21"
+    },
+    {
+      "change": "release-amended",
+      "version": "0.0.1-dev.138",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "42d96fd44f0650ec67ecaa20ad080f5d3e3f2e15",
+          "after": "05c6cf2cfc920095e3d9e7582fc7daae6294e8dc"
+        }
+      ]
+    }
+  ]
+}
