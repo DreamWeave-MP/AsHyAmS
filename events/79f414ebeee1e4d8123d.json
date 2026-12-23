@@ -1,0 +1,31 @@
+{
+  "id": "79f414ebeee1e4d8123d",
+  "kind": "changed",
+  "project": "1968bc35-2839-4a92-9161-17481e76896d",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "CHIM Climbing",
+  "observed_at": "2026-12-23T06:05:08Z",
+  "before": "67f3bcc1ed34a0bdc546d512f08d4422e4d93338468cc694874064b2c79e84e0",
+  "after": "f51c7a008bebd3d4009ca51a56ebb2daabc7d224977c74350aed3ed78df34f16",
+  "changes": [
+    {
+      "change": "release-date",
+      "version": "0.511-dev.6",
+      "before": "2026-12-21",
+      "after": "2026-12-23"
+    },
+    {
+      "change": "release-amended",
+      "version": "0.511-dev.6",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "05c6cf2cfc920095e3d9e7582fc7daae6294e8dc",
+          "after": "57f64e8acbb71f509c03c7dca0c79af7cc598a49"
+        }
+      ]
+    }
+  ]
+}

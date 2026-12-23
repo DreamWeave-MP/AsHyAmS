@@ -33,19 +33,19 @@
   },
   "channels": {
     "development": {
-      "version": "0.9631-dev.33"
+      "version": "0.9631-dev.97"
     }
   },
   "releases": [
     {
-      "version": "0.9631-dev.33",
+      "version": "0.9631-dev.97",
       "channel": "development",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "status": "available",
       "source": {
         "repository": "https://github.com/DreamWeave-MP/S3ctors-S3cret-St4sh",
         "release": "development",
-        "revision": "05c6cf2cfc920095e3d9e7582fc7daae6294e8dc"
+        "revision": "57f64e8acbb71f509c03c7dca0c79af7cc598a49"
       },
       "runtimes": {
         "openmw": ">=0.51"
@@ -72,22 +72,8 @@
             "main": {
               "data_directories": [
                 "00 Core",
-                "01 Tamriel Rebuilt Playlists",
-                "02 Project Cyrodiil Playlists",
-                "03 Muse Expansion Playlists",
-                "04 Vindsvept Solstheim",
-                "05 Secrets of the Crystal City",
-                "06 Songbook of the North",
-                "08 Redguard Music",
-                "09 Nordic Lands",
-                "10 Inns and Taverns",
-                "11 Daggerfall Guild Themes",
-                "14 General Dungeon",
-                "15 Provincial Music",
-                "18 Better Music System Redone",
-                "12 BBL Drizzy",
-                "16 Bgi Inor",
-                "07 Starwind Playlists"
+                "01 Starwind",
+                "02 Songbook of the North"
               ],
               "content_files": [
                 "S3maphore.esp"
@@ -112,9 +98,9 @@
           "format": "flat",
           "filename": "s3maphore.zip",
           "media_type": "application/zip",
-          "size": 72127637,
+          "size": 67461338,
           "digests": {
-            "sha256": "9cdfc470b138f04a4c89d973b1bee334eb9cf2b56f3a71117bdba3cc2e56e69f"
+            "sha256": "99cab79fca253811050a5d471688805377e5489d8fbd3196c0559f3d48218ebf"
           },
           "layout": {
             "release_document": "dreamweave.release.json",

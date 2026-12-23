@@ -27,19 +27,19 @@
   },
   "channels": {
     "development": {
-      "version": "0.0.1-dev.47"
+      "version": "0.0.1-dev.48"
     }
   },
   "releases": [
     {
-      "version": "0.0.1-dev.47",
+      "version": "0.0.1-dev.48",
       "channel": "development",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "status": "available",
       "source": {
         "repository": "https://github.com/DreamWeave-MP/S3ctors-S3cret-St4sh",
         "release": "development",
-        "revision": "05c6cf2cfc920095e3d9e7582fc7daae6294e8dc"
+        "revision": "57f64e8acbb71f509c03c7dca0c79af7cc598a49"
       },
       "runtimes": {
         "openmw": "*"
@@ -90,9 +90,9 @@
           "format": "flat",
           "filename": "dr1p.zip",
           "media_type": "application/zip",
-          "size": 768251,
+          "size": 769611,
           "digests": {
-            "sha256": "a630741fd5ef21035269c3c480558f0d6f69fdb19ea5c6817517dc7f8ae95c6f"
+            "sha256": "0c2fc0b33ead383ff85ec5d4056660072abd1b3b9b33ba1da2e733cb6f9a0f1e"
           },
           "layout": {
             "release_document": "dreamweave.release.json",

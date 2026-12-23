@@ -1,0 +1,31 @@
+{
+  "id": "16f6a542c69f2cd0297e",
+  "kind": "changed",
+  "project": "a0ae5b47-703f-4013-b5ed-3e3bf234fd66",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Starwind PVP",
+  "observed_at": "2026-12-23T06:05:08Z",
+  "before": "acefef645646fcf7b51f138285323d1da63309b3a11267c3b7501bb92fde9c9e",
+  "after": "88b89638a0c6e472d67c4e5be346e2d3e286b7c951b059b57dd1a4f8e1d3c5fe",
+  "changes": [
+    {
+      "change": "release-date",
+      "version": "0.2-dev.4",
+      "before": "2026-12-21",
+      "after": "2026-12-23"
+    },
+    {
+      "change": "release-amended",
+      "version": "0.2-dev.4",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "05c6cf2cfc920095e3d9e7582fc7daae6294e8dc",
+          "after": "57f64e8acbb71f509c03c7dca0c79af7cc598a49"
+        }
+      ]
+    }
+  ]
+}

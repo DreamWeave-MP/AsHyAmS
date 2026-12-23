@@ -1,0 +1,31 @@
+{
+  "id": "090897fd25f9936a23b9",
+  "kind": "changed",
+  "project": "4d0348b2-0622-44d4-a4ef-114380d8912b",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Starwind Map Expansion",
+  "observed_at": "2026-12-23T06:05:08Z",
+  "before": "b9ec71209e1170be1d16c8aea245cdf9ca3c40a7a7d0417e82a2971c01ad75c7",
+  "after": "592f44e8020435e494418a1003dbab72aa6794e8bdb3bc53e36913adb40f600c",
+  "changes": [
+    {
+      "change": "release-date",
+      "version": "0.0.1-dev.3",
+      "before": "2026-12-21",
+      "after": "2026-12-23"
+    },
+    {
+      "change": "release-amended",
+      "version": "0.0.1-dev.3",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "05c6cf2cfc920095e3d9e7582fc7daae6294e8dc",
+          "after": "57f64e8acbb71f509c03c7dca0c79af7cc598a49"
+        }
+      ]
+    }
+  ]
+}

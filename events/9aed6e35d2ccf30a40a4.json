@@ -1,0 +1,31 @@
+{
+  "id": "9aed6e35d2ccf30a40a4",
+  "kind": "changed",
+  "project": "ec13bb40-584e-45e6-aabc-b426ea6833a3",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Toolgun",
+  "observed_at": "2026-12-23T06:05:08Z",
+  "before": "4b022dd2898fd9591adc14aacc680ab46669e1afd214b012ac94c0430df5cb71",
+  "after": "1a897b40930027c9fac4ac6097847f5339f77f57257359ae95da93c936bada12",
+  "changes": [
+    {
+      "change": "release-date",
+      "version": "0.1.1-dev.5",
+      "before": "2026-12-21",
+      "after": "2026-12-23"
+    },
+    {
+      "change": "release-amended",
+      "version": "0.1.1-dev.5",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "05c6cf2cfc920095e3d9e7582fc7daae6294e8dc",
+          "after": "57f64e8acbb71f509c03c7dca0c79af7cc598a49"
+        }
+      ]
+    }
+  ]
+}
