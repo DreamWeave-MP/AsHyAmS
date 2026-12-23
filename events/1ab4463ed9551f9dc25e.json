@@ -1,0 +1,25 @@
+{
+  "id": "1ab4463ed9551f9dc25e",
+  "kind": "changed",
+  "project": "cbd85ee7-f08c-4633-8efd-82394f437807",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Crassified Navigation",
+  "observed_at": "2026-12-23T13:53:27Z",
+  "before": "cbaaa7b162b05c676a72ff78cf7e470d03842507d38ed604cedd5f20aecee2dd",
+  "after": "80bfb991446f57b7fe6131cd65cfed4adda5411aea7315fe335a279ad44f48de",
+  "changes": [
+    {
+      "change": "release-amended",
+      "version": "1.1-dev.7",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "57f64e8acbb71f509c03c7dca0c79af7cc598a49",
+          "after": "07ec9989bf29b6a182cb0adf3f79a7352d7ed3ca"
+        }
+      ]
+    }
+  ]
+}

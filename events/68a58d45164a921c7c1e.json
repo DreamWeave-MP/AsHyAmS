@@ -1,0 +1,102 @@
+{
+  "id": "68a58d45164a921c7c1e",
+  "kind": "changed",
+  "project": "28030d08-79fc-4aeb-aa6f-69e8ebd0940b",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "S3maphore",
+  "observed_at": "2026-12-23T13:53:27Z",
+  "before": "06e736e5bdc39afe0eb570b5a0dc454b5bbf8fda41788aa3a3ef5e70584d416f",
+  "after": "7a5b623902242cb07b22504e3318c5ab4669b2dd518932a3cf9726b499777d2a",
+  "changes": [
+    {
+      "change": "channel-head",
+      "channel": "development",
+      "before": "0.9631-dev.97",
+      "after": "1.01-dev.0",
+      "changes": [
+        {
+          "change": "runtime",
+          "runtime": "openmw",
+          "before": ">=0.51",
+          "after": ">=0.52"
+        },
+        {
+          "change": "artifact-size",
+          "artifact": "flat",
+          "before": 67461338,
+          "after": 68154529
+        }
+      ]
+    },
+    {
+      "change": "channel-head",
+      "channel": "stable",
+      "before": null,
+      "after": "1.0",
+      "changes": []
+    },
+    {
+      "change": "release-added",
+      "version": "1.01-dev.0",
+      "channel": "development",
+      "date": "2026-12-23",
+      "status": "available",
+      "notes": null
+    },
+    {
+      "change": "release-added",
+      "version": "1.0",
+      "channel": "stable",
+      "date": "2026-12-23",
+      "status": "available",
+      "notes": {
+        "summary": "Stand somewhere, press F6, pick a song: it plays there from now on. One folder to install, a window to see and change what plays where, and no more quitting over a broken playlist file.",
+        "added": [
+          "All playlists are in 00 Core now, instead of in fifteen numbered folders. If you installed by hand, delete every S3maphore data= line from openmw.cfg except the one for 00 Core. 07 Starwind Playlists is now 01 Starwind, and 06 Songbook of the North is now 02 Songbook of the North.",
+          "An Add-ons page, opened with F6: see which music mods S3maphore supports, whether their music was found, and switch each set of playlists on or off.",
+          "A playlist window, opened with F6: see in plain words when each playlist plays, change that, its songs and its options, make playlists of your own, and share them as text that a friend can paste into theirs.",
+          "A music player across the bottom of that window: see what is playing, go back or skip, listen to any song or playlist wherever you are, and read why a playlist is not playing right now.",
+          "Names, artists and albums, for playlists and songs, which you can change in the window and share along with a playlist. They are searched when you add songs.",
+          "A playlist can set its own silence between songs, and borrow songs from other playlists.",
+          "Music where you stand: open the window, press Here, and click a playlist or a folder. It plays around that spot, in that building, town or region from then on, and can be shared.",
+          "Music markers: clone one in OpenMW-CS, name it after a folder in Music or a playlist, and place it. A folder can hold others for the middle, the edge, day, night and battle. The music starts as you walk in, without waiting for the song that plays.",
+          "Stingers: short songs in Music/stingers play when you discover a place, gain a level, start or finish a quest, win a fight, get a bounty or are promoted.",
+          "Themes: songs in Music/themes play while you talk to a person, or to anyone of a faction, class or race.",
+          "Music from something in the world, such as a bard or a band: place a speaker in OpenMW-CS, or name a folder in Music/world after the ID of what plays it. Its volume follows the Voice slider.",
+          "Folders for regions and places: songs in Music/regions and Music/cells play there. A sound in the region's list in OpenMW-CS does the same.",
+          "Songbooks: a plugin can carry playlists as the text of a book.",
+          "Rules for global variables, so that quests and scripts can choose the music, and for kills, objects near you, kinds of buildings, people around you and who you are talking to.",
+          "A playlist can keep the music quiet on purpose.",
+          "F7 goes back to the song before.",
+          "Every playlist that comes with S3maphore can be changed in it, and new rules cover quests, enemy factions and levels, shops and map squares.",
+          "Playlist files can declare when they play with When, which the window can read. An isValidCallback still works.",
+          "Everything the window says can be translated: see l10n/S3maphorePlaylists.",
+          "A message on screen and in the log when S3maphore stops making progress, with what it is waiting for.",
+          "The settings are in that window now, under Settings, instead of in OpenMW's settings menu. Its keys can be changed there, and controller buttons can be picked for them. Each setting is explained at the bottom, also when you move with a controller.",
+          "A track in a playlist file no longer needs music/ in front of it.",
+          "The version is the first thing S3maphore writes to the log."
+        ],
+        "changed": [
+          "S3maphore needs H3lp Yours3lf 0.9 or newer, and with it OpenMW 0.52 or newer.",
+          "A playlist that starts at once also ends the silence between two songs.",
+          "A playlist file with a mistake in it is skipped with a message, instead of quitting the game.",
+          "Sets that play in the same places as the most used ones are off until you switch them on.",
+          "BBL Drizzy and Bgi Inor are gone.",
+          "Every playlist has a name of its own, and the makers of its music are credited."
+        ],
+        "fixed": [
+          "A quest update, F8 or the player's death while playlists are loading no longer stops all music without a message.",
+          "A playlist that plays one track plays it before it switches itself off.",
+          "Playlists that do not shuffle play in the order they are listed, and shuffled ones never play a song twice in a row.",
+          "Skipping a song no longer lands in a silence.",
+          "A time of day that runs past midnight works in playlist rules."
+        ]
+      }
+    },
+    {
+      "change": "release-removed",
+      "version": "0.9631-dev.97",
+      "channel": "development"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "1a641e4ab48c5e837b68",
+  "kind": "changed",
+  "project": "9d492d12-1bd3-4b70-afbf-29aadbe64bed",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Fargoth Assassins",
+  "observed_at": "2026-12-23T13:53:27Z",
+  "before": "323560d0ca19f1bde0c2a3f92fe32588abfd2d6d5096860f7058cce3e9c59be6",
+  "after": "37ef96d39d7a5063df086b077eb87e39b9d16b31ac24f15dbd7fa9e64690a463",
+  "changes": [
+    {
+      "change": "release-amended",
+      "version": "0.6-dev.5",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "57f64e8acbb71f509c03c7dca0c79af7cc598a49",
+          "after": "07ec9989bf29b6a182cb0adf3f79a7352d7ed3ca"
+        }
+      ]
+    }
+  ]
+}

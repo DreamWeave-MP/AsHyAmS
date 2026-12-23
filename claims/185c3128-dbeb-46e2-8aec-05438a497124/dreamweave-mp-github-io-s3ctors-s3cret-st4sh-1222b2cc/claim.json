@@ -9,20 +9,20 @@
     "status": "active",
     "page": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/s3ui/",
     "manifest": "https://dreamweave-mp.github.io/S3ctors-S3cret-St4sh/dreamweave/projects/185c3128-dbeb-46e2-8aec-05438a497124.json",
-    "manifest_sha256": "a081cdc028598e0b53d54312b2bce81cacbdf73b9747b6b137f0745572d10b9e",
+    "manifest_sha256": "9704d72d9e5eb61dc12c3af4c292e96394b3d8e938776f8c8f7fcf29d0543bc7",
     "updated": "2026-12-23",
     "channels": {
       "development": "0.0.1-dev.138"
     }
   },
-  "advertised_sha256": "a081cdc028598e0b53d54312b2bce81cacbdf73b9747b6b137f0745572d10b9e",
-  "ingested_sha256": "a081cdc028598e0b53d54312b2bce81cacbdf73b9747b6b137f0745572d10b9e",
+  "advertised_sha256": "9704d72d9e5eb61dc12c3af4c292e96394b3d8e938776f8c8f7fcf29d0543bc7",
+  "ingested_sha256": "9704d72d9e5eb61dc12c3af4c292e96394b3d8e938776f8c8f7fcf29d0543bc7",
   "rejected": null,
   "health": "current",
   "problem": null,
   "media": null,
   "first_observed": "2026-09-30T01:45:06Z",
-  "last_changed": "2026-12-23T06:05:08Z",
-  "last_attempt": "2026-12-23T06:05:08Z",
-  "last_success": "2026-12-23T06:05:08Z"
+  "last_changed": "2026-12-23T13:53:27Z",
+  "last_attempt": "2026-12-23T13:53:27Z",
+  "last_success": "2026-12-23T13:53:27Z"
 }

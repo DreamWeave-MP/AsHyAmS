@@ -33,22 +33,25 @@
   },
   "channels": {
     "development": {
-      "version": "0.9631-dev.97"
+      "version": "1.01-dev.0"
+    },
+    "stable": {
+      "version": "1.0"
     }
   },
   "releases": [
     {
-      "version": "0.9631-dev.97",
+      "version": "1.01-dev.0",
       "channel": "development",
       "date": "2026-12-23",
       "status": "available",
       "source": {
         "repository": "https://github.com/DreamWeave-MP/S3ctors-S3cret-St4sh",
         "release": "development",
-        "revision": "57f64e8acbb71f509c03c7dca0c79af7cc598a49"
+        "revision": "07ec9989bf29b6a182cb0adf3f79a7352d7ed3ca"
       },
       "runtimes": {
-        "openmw": ">=0.51"
+        "openmw": ">=0.52"
       },
       "platforms": [],
       "provides": [],
@@ -98,9 +101,9 @@
           "format": "flat",
           "filename": "s3maphore.zip",
           "media_type": "application/zip",
-          "size": 67461338,
+          "size": 68154529,
           "digests": {
-            "sha256": "99cab79fca253811050a5d471688805377e5489d8fbd3196c0559f3d48218ebf"
+            "sha256": "65cc896d70e99fbc06c8be56072622b3e1ff1439246c9af9bae6b47e0db8e557"
           },
           "layout": {
             "release_document": "dreamweave.release.json",
@@ -109,6 +112,128 @@
           "sources": [
             {
               "url": "https://github.com/DreamWeave-MP/S3ctors-S3cret-St4sh/releases/download/development/s3maphore.zip",
+              "kind": "publisher"
+            }
+          ],
+          "signatures": []
+        }
+      ]
+    },
+    {
+      "version": "1.0",
+      "channel": "stable",
+      "date": "2026-12-23",
+      "status": "available",
+      "source": {
+        "repository": "https://github.com/DreamWeave-MP/S3ctors-S3cret-St4sh",
+        "tag": "s3maphore-1.0",
+        "revision": "4c618f79dc1935e2348f59b1cbfcfd461ba09c5b"
+      },
+      "notes": {
+        "summary": "Stand somewhere, press F6, pick a song: it plays there from now on. One folder to install, a window to see and change what plays where, and no more quitting over a broken playlist file.",
+        "added": [
+          "All playlists are in 00 Core now, instead of in fifteen numbered folders. If you installed by hand, delete every S3maphore data= line from openmw.cfg except the one for 00 Core. 07 Starwind Playlists is now 01 Starwind, and 06 Songbook of the North is now 02 Songbook of the North.",
+          "An Add-ons page, opened with F6: see which music mods S3maphore supports, whether their music was found, and switch each set of playlists on or off.",
+          "A playlist window, opened with F6: see in plain words when each playlist plays, change that, its songs and its options, make playlists of your own, and share them as text that a friend can paste into theirs.",
+          "A music player across the bottom of that window: see what is playing, go back or skip, listen to any song or playlist wherever you are, and read why a playlist is not playing right now.",
+          "Names, artists and albums, for playlists and songs, which you can change in the window and share along with a playlist. They are searched when you add songs.",
+          "A playlist can set its own silence between songs, and borrow songs from other playlists.",
+          "Music where you stand: open the window, press Here, and click a playlist or a folder. It plays around that spot, in that building, town or region from then on, and can be shared.",
+          "Music markers: clone one in OpenMW-CS, name it after a folder in Music or a playlist, and place it. A folder can hold others for the middle, the edge, day, night and battle. The music starts as you walk in, without waiting for the song that plays.",
+          "Stingers: short songs in Music/stingers play when you discover a place, gain a level, start or finish a quest, win a fight, get a bounty or are promoted.",
+          "Themes: songs in Music/themes play while you talk to a person, or to anyone of a faction, class or race.",
+          "Music from something in the world, such as a bard or a band: place a speaker in OpenMW-CS, or name a folder in Music/world after the ID of what plays it. Its volume follows the Voice slider.",
+          "Folders for regions and places: songs in Music/regions and Music/cells play there. A sound in the region's list in OpenMW-CS does the same.",
+          "Songbooks: a plugin can carry playlists as the text of a book.",
+          "Rules for global variables, so that quests and scripts can choose the music, and for kills, objects near you, kinds of buildings, people around you and who you are talking to.",
+          "A playlist can keep the music quiet on purpose.",
+          "F7 goes back to the song before.",
+          "Every playlist that comes with S3maphore can be changed in it, and new rules cover quests, enemy factions and levels, shops and map squares.",
+          "Playlist files can declare when they play with When, which the window can read. An isValidCallback still works.",
+          "Everything the window says can be translated: see l10n/S3maphorePlaylists.",
+          "A message on screen and in the log when S3maphore stops making progress, with what it is waiting for.",
+          "The settings are in that window now, under Settings, instead of in OpenMW's settings menu. Its keys can be changed there, and controller buttons can be picked for them. Each setting is explained at the bottom, also when you move with a controller.",
+          "A track in a playlist file no longer needs music/ in front of it.",
+          "The version is the first thing S3maphore writes to the log."
+        ],
+        "changed": [
+          "S3maphore needs H3lp Yours3lf 0.9 or newer, and with it OpenMW 0.52 or newer.",
+          "A playlist that starts at once also ends the silence between two songs.",
+          "A playlist file with a mistake in it is skipped with a message, instead of quitting the game.",
+          "Sets that play in the same places as the most used ones are off until you switch them on.",
+          "BBL Drizzy and Bgi Inor are gone.",
+          "Every playlist has a name of its own, and the makers of its music are credited."
+        ],
+        "fixed": [
+          "A quest update, F8 or the player's death while playlists are loading no longer stops all music without a message.",
+          "A playlist that plays one track plays it before it switches itself off.",
+          "Playlists that do not shuffle play in the order they are listed, and shuffled ones never play a song twice in a row.",
+          "Skipping a song no longer lands in a silence.",
+          "A time of day that runs past midnight works in playlist rules."
+        ]
+      },
+      "runtimes": {
+        "openmw": ">=0.52"
+      },
+      "platforms": [],
+      "provides": [],
+      "relationships": [],
+      "components": [
+        {
+          "id": "main",
+          "name": "S3maphore",
+          "path": ".",
+          "required": true,
+          "default": true,
+          "requires": [],
+          "conflicts": [],
+          "suggested_with": []
+        }
+      ],
+      "groups": [],
+      "extensions": {
+        "openmw": {
+          "components": {
+            "main": {
+              "data_directories": [
+                "00 Core",
+                "01 Starwind",
+                "02 Songbook of the North"
+              ],
+              "content_files": [
+                "S3maphore.esp"
+              ],
+              "groundcover_files": [],
+              "fallback_archives": [],
+              "fallback_entries": {},
+              "config": false,
+              "requires_content": []
+            }
+          },
+          "requires_content": [],
+          "settings": []
+        }
+      },
+      "critical_extensions": [
+        "openmw"
+      ],
+      "artifacts": [
+        {
+          "id": "flat",
+          "format": "flat",
+          "filename": "s3maphore.zip",
+          "media_type": "application/zip",
+          "size": 68154508,
+          "digests": {
+            "sha256": "5e9704b69708d076d3fd0c1b2a469bfdbe153dbf5efa967e856269e1d0940df3"
+          },
+          "layout": {
+            "release_document": "dreamweave.release.json",
+            "documentation": "s3maphore-Documentation/index.html"
+          },
+          "sources": [
+            {
+              "url": "https://github.com/DreamWeave-MP/S3ctors-S3cret-St4sh/releases/download/s3maphore-1.0/s3maphore.zip",
               "kind": "publisher"
             }
           ],

@@ -1,0 +1,25 @@
+{
+  "id": "a57df83c2124b0330023",
+  "kind": "changed",
+  "project": "f1a9f346-fdc3-4b71-b9bb-d06022c6f145",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Transmog Menu",
+  "observed_at": "2026-12-23T13:53:27Z",
+  "before": "b968f3227fe3a6683b05ca66022b3366027dcf86cc85e1103c654cc5110c2ec4",
+  "after": "d9685fcb5d95ee199d45191e7434da77a4dd531fbaf5d43b84a0adc0b5ac5fee",
+  "changes": [
+    {
+      "change": "release-amended",
+      "version": "0.7-dev.11",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "57f64e8acbb71f509c03c7dca0c79af7cc598a49",
+          "after": "07ec9989bf29b6a182cb0adf3f79a7352d7ed3ca"
+        }
+      ]
+    }
+  ]
+}

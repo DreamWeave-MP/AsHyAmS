@@ -1,0 +1,25 @@
+{
+  "id": "260ab90bec5c1c937268",
+  "kind": "changed",
+  "project": "56f73f30-68f8-4a06-aff7-9d81b7312a61",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Monochrome User Interface Supplement",
+  "observed_at": "2026-12-23T13:53:27Z",
+  "before": "7829ce22947e52391a3ffbda3856debe3af83742cfda41e85ac2937e9c4604fd",
+  "after": "b209cd18b8ae62020274b725af0a6197109f4e8a694ae05cd7a996322af32645",
+  "changes": [
+    {
+      "change": "release-amended",
+      "version": "1.1-dev.7",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "57f64e8acbb71f509c03c7dca0c79af7cc598a49",
+          "after": "07ec9989bf29b6a182cb0adf3f79a7352d7ed3ca"
+        }
+      ]
+    }
+  ]
+}

@@ -34,19 +34,22 @@
   },
   "channels": {
     "development": {
-      "version": "0.821-dev.156"
+      "version": "0.91-dev.0"
+    },
+    "stable": {
+      "version": "0.9"
     }
   },
   "releases": [
     {
-      "version": "0.821-dev.156",
+      "version": "0.91-dev.0",
       "channel": "development",
       "date": "2026-12-23",
       "status": "available",
       "source": {
         "repository": "https://github.com/DreamWeave-MP/S3ctors-S3cret-St4sh",
         "release": "development",
-        "revision": "57f64e8acbb71f509c03c7dca0c79af7cc598a49"
+        "revision": "07ec9989bf29b6a182cb0adf3f79a7352d7ed3ca"
       },
       "runtimes": {
         "openmw": ">=0.52"
@@ -97,9 +100,9 @@
           "format": "flat",
           "filename": "h3lp_yours3lf.zip",
           "media_type": "application/zip",
-          "size": 52184337,
+          "size": 52194471,
           "digests": {
-            "sha256": "33283b0cf57d31e2b9db79d0346877c693ab9cc8d719278b7469f314968c746a"
+            "sha256": "cbeb138bdccd0f1f38dcb2426c765c9383ab2c5afb12ef6e69ae69eeb41be29a"
           },
           "layout": {
             "release_document": "dreamweave.release.json",
@@ -108,6 +111,109 @@
           "sources": [
             {
               "url": "https://github.com/DreamWeave-MP/S3ctors-S3cret-St4sh/releases/download/development/h3lp_yours3lf.zip",
+              "kind": "publisher"
+            }
+          ],
+          "signatures": []
+        }
+      ]
+    },
+    {
+      "version": "0.9",
+      "channel": "stable",
+      "date": "2026-12-23",
+      "status": "available",
+      "source": {
+        "repository": "https://github.com/DreamWeave-MP/S3ctors-S3cret-St4sh",
+        "tag": "h3lp_yours3lf-0.9",
+        "revision": "4c618f79dc1935e2348f59b1cbfcfd461ba09c5b"
+      },
+      "notes": {
+        "summary": "The first release of H3UI: windows, settings pages and themes for OpenMW mods, for mouse, keyboard and controller.",
+        "added": [
+          "H3UI, a toolkit for the windows of OpenMW mods, through I.H3UI: over 30 components, and ready-made dialogs, settings pages, item grids, searchable lists and tabbed windows.",
+          "Settings for how it all looks: a Morrowind, a Starwind and a custom palette, and 41 frame materials that take any color. Mods can add palettes of their own.",
+          "Keys and controller buttons for every H3UI window: move the focus, choose, go back, and carry items. They can be changed on a page of their own.",
+          "Settings pages from a description of the settings, which follow changes made elsewhere and can go back to defaults.",
+          "Scrolling by wheel, thumb, track and buttons. Long lists only build the rows that can be seen.",
+          "Items can be dragged from one slot to another.",
+          "A documentation page for every component, module and interface, with examples to run."
+        ],
+        "changed": [
+          "Windows redraw at most once per frame, and only the part that changed.",
+          "S3lf loads its logger when it is first used, and scripts find out where they run without a failed require.",
+          "Text inputs keep capital letters."
+        ],
+        "fixed": [
+          "Random whole numbers are all equally likely.",
+          "A value of false works in ImageAtlas, and as subscribeHandler in ProtectedTable.",
+          "H3 works on OpenMW builds with Luau as well as on those with LuaJIT."
+        ],
+        "breaking": [
+          "H3 needs OpenMW 0.52 or newer.",
+          "The modules in scripts/s3/components are gone. Use the components of I.H3UI instead."
+        ]
+      },
+      "runtimes": {
+        "openmw": ">=0.52"
+      },
+      "platforms": [],
+      "provides": [],
+      "relationships": [],
+      "components": [
+        {
+          "id": "main",
+          "name": "H3lp Yours3lf",
+          "path": ".",
+          "required": true,
+          "default": true,
+          "requires": [],
+          "conflicts": [],
+          "suggested_with": []
+        }
+      ],
+      "groups": [],
+      "extensions": {
+        "openmw": {
+          "components": {
+            "main": {
+              "data_directories": [
+                "."
+              ],
+              "content_files": [
+                "H3lp Yours3lf.esp"
+              ],
+              "groundcover_files": [],
+              "fallback_archives": [],
+              "fallback_entries": {},
+              "config": false,
+              "requires_content": []
+            }
+          },
+          "requires_content": [],
+          "settings": []
+        }
+      },
+      "critical_extensions": [
+        "openmw"
+      ],
+      "artifacts": [
+        {
+          "id": "flat",
+          "format": "flat",
+          "filename": "h3lp_yours3lf.zip",
+          "media_type": "application/zip",
+          "size": 52194450,
+          "digests": {
+            "sha256": "7b4fdd1b93f37261e295e3dd845cd2ae775416996eb2dc9a010690a3f3d33247"
+          },
+          "layout": {
+            "release_document": "dreamweave.release.json",
+            "documentation": "h3lp_yours3lf-Documentation/index.html"
+          },
+          "sources": [
+            {
+              "url": "https://github.com/DreamWeave-MP/S3ctors-S3cret-St4sh/releases/download/h3lp_yours3lf-0.9/h3lp_yours3lf.zip",
               "kind": "publisher"
             }
           ],

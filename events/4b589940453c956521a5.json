@@ -1,0 +1,25 @@
+{
+  "id": "4b589940453c956521a5",
+  "kind": "changed",
+  "project": "89b83222-696a-4b0b-b243-98c44b863ff0",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Pr0f1l3r",
+  "observed_at": "2026-12-23T13:53:27Z",
+  "before": "85d6ae59e2f90c387f84f9477b4e0ed779f869b21d10ef95374f14aa6ed7b68b",
+  "after": "7872a331bfd194c64b6d73d5cdf785100950c88384565b8dc649e8ed1cd1c5c3",
+  "changes": [
+    {
+      "change": "release-amended",
+      "version": "0.0.1-dev.16",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "57f64e8acbb71f509c03c7dca0c79af7cc598a49",
+          "after": "07ec9989bf29b6a182cb0adf3f79a7352d7ed3ca"
+        }
+      ]
+    }
+  ]
+}

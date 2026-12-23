@@ -1,0 +1,25 @@
+{
+  "id": "e28a34b5891ed7f59a76",
+  "kind": "changed",
+  "project": "8d411c5d-fb05-41aa-9025-b9a60f4ccc33",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "DR1P",
+  "observed_at": "2026-12-23T13:53:27Z",
+  "before": "a22e8d29a22f3b80c65213acdd06c3469e740bda8388584f1f3d43f17b1b7e2f",
+  "after": "ee4d274faf09a43847273dac4acb2e98cea554ab820ffd70d17304417661cdab",
+  "changes": [
+    {
+      "change": "release-amended",
+      "version": "0.0.1-dev.48",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "57f64e8acbb71f509c03c7dca0c79af7cc598a49",
+          "after": "07ec9989bf29b6a182cb0adf3f79a7352d7ed3ca"
+        }
+      ]
+    }
+  ]
+}

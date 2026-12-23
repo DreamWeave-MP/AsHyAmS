@@ -1,0 +1,25 @@
+{
+  "id": "12388de63626bd7856cd",
+  "kind": "changed",
+  "project": "d2c0f0bd-19c0-4df2-b899-62690a8212f9",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "CHIM 2090",
+  "observed_at": "2026-12-23T13:53:27Z",
+  "before": "f935cdd76e894df771f8b1e7cf0adf8f8f375e9f033c40dc942e0be5e96b1700",
+  "after": "9e4a839f02b727d3bff840ae000d7110d3d9886ddeefecba6ab2b61d3903362e",
+  "changes": [
+    {
+      "change": "release-amended",
+      "version": "0.0.1-dev.23",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "57f64e8acbb71f509c03c7dca0c79af7cc598a49",
+          "after": "07ec9989bf29b6a182cb0adf3f79a7352d7ed3ca"
+        }
+      ]
+    }
+  ]
+}

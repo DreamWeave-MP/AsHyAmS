@@ -1,0 +1,25 @@
+{
+  "id": "83b313e02527d831dbad",
+  "kind": "changed",
+  "project": "9730fd78-f0d6-4c0f-bc15-51a571c43899",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "I Am Basket",
+  "observed_at": "2026-12-23T13:53:27Z",
+  "before": "736813b8be1a48932e38f94c2bfec1b54c3193b331d54619c62cff9bd2aac5d3",
+  "after": "b6ec8956b05961dde6d4e97993a03433438c1fc8cadd2fb9f99018ad5c341894",
+  "changes": [
+    {
+      "change": "release-amended",
+      "version": "0.0.1-dev.3",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "57f64e8acbb71f509c03c7dca0c79af7cc598a49",
+          "after": "07ec9989bf29b6a182cb0adf3f79a7352d7ed3ca"
+        }
+      ]
+    }
+  ]
+}

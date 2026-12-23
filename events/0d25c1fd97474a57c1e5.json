@@ -1,0 +1,25 @@
+{
+  "id": "0d25c1fd97474a57c1e5",
+  "kind": "changed",
+  "project": "5c86240d-5bf6-4095-a479-59dcaa723853",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Starwind Merged Plugin Project",
+  "observed_at": "2026-12-23T13:53:27Z",
+  "before": "2176ee0c00eba5d9df59a17188752bda29b40b41219ec23f4fedf0d6f37f4308",
+  "after": "6ee83a2471d17406de270a477e58ecdd32e329684d876cd1a177a49f9c2df501",
+  "changes": [
+    {
+      "change": "release-amended",
+      "version": "1.01-dev.6",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "57f64e8acbb71f509c03c7dca0c79af7cc598a49",
+          "after": "07ec9989bf29b6a182cb0adf3f79a7352d7ed3ca"
+        }
+      ]
+    }
+  ]
+}

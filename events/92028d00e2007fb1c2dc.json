@@ -1,0 +1,25 @@
+{
+  "id": "92028d00e2007fb1c2dc",
+  "kind": "changed",
+  "project": "cfebb85d-0200-43aa-91f4-843b0c50cb44",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "Beta Icons Restored and Reimagined",
+  "observed_at": "2026-12-23T13:53:27Z",
+  "before": "cd670d2dec8294c353ec8a758ead6fa5924029851fa0870d55ee873c57979213",
+  "after": "88f07624b78552a14477d10a77977e51823cf487d7d655163e933d9693b851b3",
+  "changes": [
+    {
+      "change": "release-amended",
+      "version": "0.821-dev.6",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "57f64e8acbb71f509c03c7dca0c79af7cc598a49",
+          "after": "07ec9989bf29b6a182cb0adf3f79a7352d7ed3ca"
+        }
+      ]
+    }
+  ]
+}

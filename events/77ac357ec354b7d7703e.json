@@ -1,0 +1,25 @@
+{
+  "id": "77ac357ec354b7d7703e",
+  "kind": "changed",
+  "project": "85f9afe2-54ff-44ee-a40a-0098f7ea1ac0",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "S4V3R",
+  "observed_at": "2026-12-23T13:53:27Z",
+  "before": "7864504b9af95184dc2f14d08686cae9e8710fcb77ee197a1d8dc82d494c441f",
+  "after": "e9e54ed7dada64c4ce88b8c04995950e48377ab98d28ccab66a42a712e0cc946",
+  "changes": [
+    {
+      "change": "release-amended",
+      "version": "1.51-dev.5",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "57f64e8acbb71f509c03c7dca0c79af7cc598a49",
+          "after": "07ec9989bf29b6a182cb0adf3f79a7352d7ed3ca"
+        }
+      ]
+    }
+  ]
+}

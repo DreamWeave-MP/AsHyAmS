@@ -1,0 +1,25 @@
+{
+  "id": "83708e77b6f8fd8d956a",
+  "kind": "changed",
+  "project": "e0b8dda4-42d9-4e31-bf3f-43be964038db",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "UI Modes Slim",
+  "observed_at": "2026-12-23T13:53:27Z",
+  "before": "848eebc1e30e470d09fc769a0b5e1ab00a3b434182b0b378a84f894215bfe019",
+  "after": "a0f33f778ad36ae59783d5a9675930ca37a3c0b4b1a1b9aa6127b6dd9fdd8342",
+  "changes": [
+    {
+      "change": "release-amended",
+      "version": "0.2-dev.5",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "57f64e8acbb71f509c03c7dca0c79af7cc598a49",
+          "after": "07ec9989bf29b6a182cb0adf3f79a7352d7ed3ca"
+        }
+      ]
+    }
+  ]
+}

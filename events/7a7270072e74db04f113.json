@@ -1,0 +1,25 @@
+{
+  "id": "7a7270072e74db04f113",
+  "kind": "changed",
+  "project": "ed77443e-a232-4eee-839d-427c515a358b",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "FlexTag",
+  "observed_at": "2026-12-23T13:53:27Z",
+  "before": "772e7a39c14af5947e5953ee95db9fdf13a3dae5f0419f0de71e25b941a339e9",
+  "after": "1a41ac19d4a90ef54e8974962cafe8aec684301612b61ff3d137eca699ec57b7",
+  "changes": [
+    {
+      "change": "release-amended",
+      "version": "1.0.2-dev.3",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "57f64e8acbb71f509c03c7dca0c79af7cc598a49",
+          "after": "07ec9989bf29b6a182cb0adf3f79a7352d7ed3ca"
+        }
+      ]
+    }
+  ]
+}

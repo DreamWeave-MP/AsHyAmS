@@ -1,0 +1,25 @@
+{
+  "id": "717b5874e04f5acb6e48",
+  "kind": "changed",
+  "project": "2480cc49-8743-4fb2-854c-2073513049c8",
+  "origin": "dreamweave-mp-github-io-s3ctors-s3cret-st4sh-1222b2cc",
+  "name": "T4rg3t5",
+  "observed_at": "2026-12-23T13:53:27Z",
+  "before": "563dbbdfa052510384327f72fc11327154238519c0533077a16d3503d3436201",
+  "after": "c9505607cd81c61589dec4b3ba3aa6add08fae99ea5b2cd344cd7952fb0b3297",
+  "changes": [
+    {
+      "change": "release-amended",
+      "version": "1.01-dev.14",
+      "channel": "development",
+      "changes": [
+        {
+          "change": "source-revision",
+          "field": "revision",
+          "before": "57f64e8acbb71f509c03c7dca0c79af7cc598a49",
+          "after": "07ec9989bf29b6a182cb0adf3f79a7352d7ed3ca"
+        }
+      ]
+    }
+  ]
+}
