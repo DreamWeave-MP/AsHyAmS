@@ -11,9 +11,9 @@
     },
     {
       "url": "https://dreamweave-mp.github.io/dream-net/dreamweave.json",
-      "outcome": "site index unchanged (HTTP 304)"
+      "outcome": "a DreamWeave site index"
     }
   ],
-  "last_attempt": "2027-01-01T19:55:05Z",
-  "last_success": "2027-01-01T19:55:05Z"
+  "last_attempt": "2027-01-02T06:26:10Z",
+  "last_success": "2027-01-02T06:26:10Z"
 }
